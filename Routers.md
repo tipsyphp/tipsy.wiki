@@ -1,6 +1,7 @@
-Route controllers can be closures, classes, or class instances. 
+#### Route controller types
+Route controllers can be closures, external classes, internal controllers or class instances. 
 
-#### Basic Closure
+**Closure Function**
 ```php
 $tipsy->router()
 	->when('/about', function() {
@@ -9,7 +10,7 @@ $tipsy->router()
 ```
 
 
-#### Class Route
+**External Class**
 ```php
 // Define the Class
 class ClassController extends Tipsy\Controller {
@@ -25,8 +26,44 @@ $tipsy->router()
 	]);
 ```
 
+**Internal Controller**
+```php
+// Define the Controller
+$tipsy->controller('InternalController', function() {
+	echo 'This is an internal Controller';
+});
 
-#### Default, or 404 page
+// Set the route
+$tipsy->router()
+	->when('about', [
+		'controller' => 'InternalController'
+	]);
+```
+
+
+**Class Instance**
+```php
+// Define the Controller
+class InstanceController extends Tipsy\Controller {
+	public function init() {
+		echo 'This is a instance';
+	}
+}
+
+// instantiate object
+$instance = new InstanceController;
+
+// Set the route
+$tipsy->router()
+	->when('about', [
+		'controller' => $instance
+	]);
+```
+
+----
+
+
+**Default, or 404 page**
 ```php
 $tipsy->router()->otherwise(function() {
   echo '404';
