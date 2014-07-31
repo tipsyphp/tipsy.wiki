@@ -24,7 +24,7 @@ composer install
 
 This is automagicly install Tipsy and the autoload dependency if you need it.
 
-#### Manual
+## Manual Installation
 Download and copy [Tipsy.php](https://github.com/arzynik/Tipsy/blob/master/src/Tipsy/Tipsy.php) to your library path.
 
 Add the below line to your bootloader or main file.
