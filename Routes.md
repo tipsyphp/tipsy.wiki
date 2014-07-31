@@ -63,11 +63,20 @@ $tipsy->router()
 The router supports two methods, and can be chained.
 
 #### When
-Used for defining a route.
+Used for defining a route with any method.
 
 ```php
 $tipsy->router()->when(function() {
 	echo 'Hello';
+});
+```
+
+#### Get, Post, Put, Delete, or other methods
+Used for defining a route with a specific method
+
+```php
+$tipsy->router()->post(function() {
+	echo 'Yay! Stuff!';
 });
 ```
 
@@ -92,6 +101,19 @@ $tipsy->router()
 	->otherwise(function() {
 		echo '404';
 	});
+```
+
+### Route as array
+You can create the route using an array to allow further customization.
+```php
+$tipsy->router()
+	->when([
+		'route' => 'update',
+		'method' => 'post,put',
+		'controller' => function() {
+			echo 'Updating content...';
+		}
+	]);
 ```
 
 ## Home & route aliases
