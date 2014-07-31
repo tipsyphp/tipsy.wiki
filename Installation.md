@@ -1,5 +1,5 @@
 ## Install Using Composer
-Install Composer if you haven't already. I prefer to install globally so you can use the command **composer** from anywhere in your shell.
+Install Composer if you haven't already. Composer is a really easy to use PHP dependency & package management tool. I prefer to install globally so you can use the command **composer** from anywhere in your terminal.
 
 **On OSX**
 ```sh
@@ -13,7 +13,7 @@ Everyone else can [Download Composer](https://getcomposer.org/) here, and [Read 
 ##### Add tipsy to your composer.json
 ```javascript
 "require": {
-  "arzynik/tipsy": "dev-master"
+	"arzynik/tipsy": "dev-master"
 }
 ```
 
@@ -25,13 +25,9 @@ composer install
 This is automagicly install Tipsy and the autoload dependency if you need it.
 
 #### Manual
+Download and copy [Tipsy.php](https://github.com/arzynik/Tipsy/blob/master/src/Tipsy/Tipsy.php) to your library path.
 
-1. Copy **Tipsy.php** to your library path.
-
-2. Include the Tipsy library:
-
+Add the below line to your bootloader or main file.
 ```php
 require_once 'Tipsy.php';
 ```
-
-3. Do shit.
