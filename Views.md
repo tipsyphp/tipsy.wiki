@@ -47,7 +47,7 @@ $tipsy->config(['view' => [
 
 
 #### Adding paths in config
-You can set config either using the methods above, or using an ini file.
+You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/arzynik/Tipsy/wiki/Config).
 
 ```php
 // Tell tipsy to read the config file
