@@ -145,7 +145,7 @@ For a list of all available services, see [Services](https://github.com/arzynik/
 ```php
 $tipsy->router()
 	->when('user/:id', function($Params, $Scope, $View) {
-		$Scope->user = $Params['id'];
+		$Scope->user = $Params->id;
 		$View->display('home');
   });
 ```
