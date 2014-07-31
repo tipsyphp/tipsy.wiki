@@ -133,7 +133,25 @@ $tipsy->router()
 ```
 
 
-## Parameters and 
+## Parameters and Route Params
+
+## Dependency Injection
+Tipsy allows easy reference of a bunch of different objects and models used within itself.
+
+
+#### Class reference
+```php
+$this->tip->model('User', [
+	sup => function() {
+		return 'Sup '.$this->user;
+	}
+]);
+
+$tipsy->router()
+	->when('user', function($User) {
+		echo $User->sup();
+	});
+```
 
 ```php
 $t->router()
