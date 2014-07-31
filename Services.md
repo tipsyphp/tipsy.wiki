@@ -6,9 +6,9 @@ Tipsy uses Dependency Injection to allow easy access to services.
 Allows access to the view renderer.
 ```php
 $tipsy->router()
-	->when('user/:id', function($View) {
+	->when('', function($View) {
 		$View->display('home');
-  });
+	});
 ```
 
 #### Scope
@@ -20,7 +20,7 @@ $tipsy->router()
 		$Scope->message = 'Hello!';
 		$View->display('chat'); // will output "<b>Hello!</b>"
 		echo $Scope->message; // will output "Goodbye!"
-  });
+	});
 ```
 
 ```phtml
@@ -31,12 +31,36 @@ $tipsy->router()
 
 #### Tipsy
 Direct access to the Tipsy object.
+```php
+$tipsy->router()
+	->when('debug', function($Tipsy) {
+		var_dump($Tipsy->config());
+	});
+```
 
 #### Route
 Direct access to the current route
+```php
+$tipsy->router()
+	->when('debug', function($Route) {
+		var_dump($Route);
+	});
+```
 
 #### Params
-Access to URL params, or JSON post data.
+Access to route params. Anything that starts with "**:**" will populate this service.
+```php
+$tipsy->router()
+	->when('user/:id', function($Params) {
+		echo $Params->id;
+	});
+```
 
 #### Request
-The HTTP request service.
+The HTTP request service. Access to request variables or JSON post data.
+```php
+$tipsy->router()
+	->post('post', function($Request) {
+		var_dump($Request);
+	});
+```
