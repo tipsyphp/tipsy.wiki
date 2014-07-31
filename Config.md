@@ -26,6 +26,7 @@ $tipsy->config(['view' => [
 ]]);
 ```
 
+#### INI file
 ```php
 // Tell tipsy to read the config file
 $tipsy->config('config.ini');
@@ -40,4 +41,28 @@ host=localhost
 path=views
 ```
 
+#### Multiple INI files
+```php
+// Tell tipsy to read the config files
+$tipsy->config('db.ini');
+$tipsy->config('config.ini');
+```
 
+```ini
+; File located at db.ini
+[db]
+host=localhost
+user=root
+pass=root
+database=tipsy
+```
+
+```ini
+; File located at config.ini
+[tipsy]
+version=0.01
+
+[view]
+path=
+layout=LayoutTest
+```
