@@ -168,7 +168,7 @@ $tipsy->router()
 
 
 ## Routing URLs
-Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. I like to route all requests to tipsy using a **.htaccess** file.
+Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. I like to route all requests using a **.htaccess** file.
 
 ```apache
 allow from all
