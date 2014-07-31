@@ -3,6 +3,7 @@ Tipsy does not come with a complicated tempting engine. All templates are PHTML.
 ## Examples
 
 #### Single view with no layout
+By default the path is the current directory. But you can set it to anything you want.
 
 ```php
 // Set the path of the view
@@ -42,4 +43,24 @@ $tipsy->config(['view' => [
 <div class="content">
 	<?=$this->content?>
 </div>
+```
+
+
+#### Adding paths in config
+You can set config either using the methods above, or using an ini file.
+
+```php
+// Tell tipsy to read the config file
+$tipsy->config('config.ini');
+```
+
+```ini
+; File located at config.ini
+[view]
+path=views
+layout=layout
+stack[]=main/english
+stack[]=main/spanish
+stack[]=cobrand/english
+stack[]=cobrand/spanish
 ```
