@@ -139,8 +139,8 @@ $tipsy->router()
 ## Dependency Injection
 Tipsy allows easy reference of a bunch of different services and models used within itself.
 
-#### Parameters and Route Params
-For a list of all available services, see [DI Services](https://github.com/arzynik/Tipsy/wiki/DI Services).
+#### Services
+For a list of all available services, see [Services](https://github.com/arzynik/Tipsy/wiki/Services).
 
 ```php
 $tipsy->router()
