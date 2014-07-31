@@ -21,14 +21,12 @@ $tipsy->router()
 	->when('chat', function($Scope, $View) {
 		$Scope->message = 'Hello!';
 		$View->display('chat'); // will output "<b>Hello!</b>"
-		echo $Scope->message; // will output "Goodbye!"
 	});
 ```
 
 ```phtml
-// Chat PHTML
+<?/* Chat PHTML */ ?>
 <b><?=$message?></b>
-<? $message = 'Goodbye!'?>
 ```
 
 #### Tipsy
