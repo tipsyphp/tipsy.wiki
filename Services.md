@@ -63,6 +63,6 @@ The HTTP request service. Access to request variables or JSON post data.
 ```php
 $tipsy->router()
 	->post('post', function($Request) {
-		var_dump($Request);
+		var_dump($Request); // will print everything typically in $_POST
 	});
 ```
