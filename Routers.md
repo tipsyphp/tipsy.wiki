@@ -1,7 +1,7 @@
-### Route controller types
+## Route controller types
 Route controllers can be closures, external classes, internal controllers or class instances. 
 
-**Closure Function**
+#### Closure Function
 ```php
 $tipsy->router()
 	->when('/about', function() {
@@ -9,8 +9,7 @@ $tipsy->router()
 	});
 ```
 
-
-**External Class**
+#### External Class
 ```php
 // Define the Class
 class ClassController extends Tipsy\Controller {
@@ -26,7 +25,7 @@ $tipsy->router()
 	]);
 ```
 
-**Internal Controller**
+#### Internal Controller
 ```php
 // Define the Controller
 $tipsy->controller('InternalController', function() {
@@ -40,8 +39,7 @@ $tipsy->router()
 	]);
 ```
 
-
-**Class Instance**
+#### Class Instance
 ```php
 // Define the Controller
 class InstanceController extends Tipsy\Controller {
@@ -60,25 +58,29 @@ $tipsy->router()
 	]);
 ```
 
-----
-### Route methods
+
+## Route methods
 The router supports two methods, and can be chained.
 
-**When**, used for defining a route.
+#### When
+Used for defining a route.
+
 ```php
 $tipsy->router()->when(function() {
 	echo 'Hello';
 });
 ```
 
-**Otherwise**, used for default, or 404 pages.
+#### Otherwise
+Used for default, or 404 pages.
+
 ```php
 $tipsy->router()->otherwise(function() {
 	echo '404';
 });
 ```
 
-**Method Chaining** can be used because each method returns the router object.
+#### Method Chaining
 ```php
 $tipsy->router()
 	->when('home', function() {
