@@ -54,3 +54,8 @@ To enable short tags, add the following line to your **php.ini**
 ```ini
 short_open_tag = On
 ```
+
+Or you can add it using an Apache **.htaccess**
+```
+php_value short_open_tag On
+```
