@@ -60,7 +60,7 @@ $tipsy->router()
 
 
 ## Route methods
-The router supports two methods, and can be chained.
+The router supports any amount of routes, methods, and can be chained.
 
 #### When
 Used for defining a route with any method.
@@ -72,7 +72,7 @@ $tipsy->router()->when(function() {
 ```
 
 #### Get, Post, Put, Delete, or other methods
-Used for defining a route with a specific method
+Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
 
 ```php
 $tipsy->router()->post(function() {
@@ -103,7 +103,7 @@ $tipsy->router()
 	});
 ```
 
-### Route as array
+#### Route as array
 You can create the route using an array to allow further customization.
 ```php
 $tipsy->router()
