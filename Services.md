@@ -3,7 +3,8 @@ Tipsy uses Dependency Injection to allow easy access to services.
 ## Available Services
 
 #### View
-Allows access to the view renderer.
+Allows access to the view renderer. For more information see [Views](https://github.com/arzynik/Tipsy/wiki/Views).
+
 ```php
 $tipsy->router()
 	->when('', function($View) {
@@ -12,7 +13,8 @@ $tipsy->router()
 ```
 
 #### Scope
-The scope of the view. All variables are passes by reference to allow two way data binding.
+The scope of the view. All variables are passes by reference to allow two way data binding. For more information see [Views](https://github.com/arzynik/Tipsy/wiki/Views).
+
 ```php
 // Router PHP
 $tipsy->router()
