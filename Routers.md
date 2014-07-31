@@ -1,6 +1,29 @@
-Routes can be closures, classes, or class instances. 
+Route controllers can be closures, classes, or class instances. 
 
-#### Closures
+#### Basic Closure
+```php
+$tipsy->router()
+	->when('/about', function() {
+		echo 'This is us!';
+	});
+```
+
+
+#### Class Route
+```php
+// Define the Class
+class ClassController extends Tipsy\Controller {
+	public function init() {
+		echo 'This is a class';
+	}
+}
+
+// Set the route
+$tipsy->router()
+	->when('about', [
+		'controller' => 'LibraryController'
+	]);
+```
 
 
 #### Default, or 404 page
