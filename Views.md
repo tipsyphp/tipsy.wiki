@@ -1,4 +1,4 @@
-Tipsy does not come with a complicated tempting engine. All templates are PHTML. It supports a single layout file as well as cascading include directories.
+Tipsy does not come with a complicated tempting engine. All templates are PHTML. It supports layouts as well as cascading include directories.
 
 ## Examples
 
