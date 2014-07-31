@@ -46,6 +46,22 @@ $tipsy->config(['view' => [
 ```
 
 
+#### Returning output
+The view service supports both **display**, which outputs, and **render**, which returns the output to a variable.
+
+```php
+$tipsy->router()
+	->when('/chat/reply', function($View) {
+		$output = $View->render('reply');
+
+		echo json_encode([
+			'time' => date('Y-m-d H:i:s'),
+			'html' => $output
+		]);
+	});
+```
+
+
 #### Adding paths in config
 You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/arzynik/Tipsy/wiki/Config).
 
