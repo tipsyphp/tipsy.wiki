@@ -110,6 +110,9 @@ $tipsy->router()
 	})
 ```
 
+
+## Parameters and 
+
 ```php
 $t->router()
   ->when('/', function($Scope, $View) {
