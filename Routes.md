@@ -105,6 +105,7 @@ $tipsy->router()
 
 #### Route as array
 You can create the route using an array to allow further customization.
+
 ```php
 $tipsy->router()
 	->when([
@@ -133,30 +134,34 @@ $tipsy->router()
 ```
 
 
-## Parameters and Route Params
+
 
 ## Dependency Injection
-Tipsy allows easy reference of a bunch of different objects and models used within itself.
+Tipsy allows easy reference of a bunch of different services and models used within itself.
 
+#### Parameters and Route Params
+For a list of all available services, see [DI Services](https://github.com/arzynik/Tipsy/wiki/DI Services).
+
+```php
+$tipsy->router()
+	->when('user/:id', function($Params, $Scope, $View) {
+		$Scope->user = $Params['id'];
+		$View->display('home');
+  });
+```
 
 #### Class reference
 ```php
-$this->tip->model('User', [
+// Define the User
+$tipsy->model('User', [
 	sup => function() {
 		return 'Sup '.$this->user;
 	}
 ]);
 
+// Set the route
 $tipsy->router()
 	->when('user', function($User) {
 		echo $User->sup();
 	});
-```
-
-```php
-$t->router()
-  ->when('/', function($Scope, $View) {
-    $Scope->user = 'Devin';
-    $View->display('home');
-  });
 ```
