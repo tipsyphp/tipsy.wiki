@@ -22,3 +22,24 @@ $tipsy->router()
 <?/* view located in views/home.phtml */?>
 Welcome <b><?=$user?></b>!
 ```
+
+#### Adding a layout
+By default Tipsy will look for **layout.phtml** in your view path, but you can set it to anything you want.
+
+```php
+// Set the path of the view and layout
+$tipsy->config(['view' => [
+	'path' => 'views',
+	'layout' => 'awesome-layout'
+]]);
+```
+
+```phtml
+<?/* layout located in views/awesome-layout.phtml */?>
+<title>Awesome</title>
+<h1>Awesome.sauce</h1>
+
+<div class="content">
+	<?=$this->content?>
+</div>
+```
