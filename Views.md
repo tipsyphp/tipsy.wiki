@@ -62,6 +62,26 @@ $tipsy->router()
 ```
 
 
+#### Two way data binding
+All variables are passed by reference so you can change anything in, and out of the templates.
+
+```php
+// Router PHP
+$tipsy->router()
+	->when('chat', function($Scope, $View) {
+		$Scope->message = 'Hello!';
+		$View->display('chat');			// will output "<b>Hello!</b>"
+		echo $Scope->message;			// will output "Goodbye!"
+	});
+```
+
+```phtml
+<? /* chat.phtml */ ?>
+<b><?=$message?></b>
+<? $message = 'Goodbye!'?>
+```
+
+
 #### Adding paths in config
 You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/arzynik/Tipsy/wiki/Config).
 
