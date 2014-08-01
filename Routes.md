@@ -133,14 +133,14 @@ Example:
 $tipsy->router()
 	->when('about', function() {
 		echo 'I am a little boy.';
-	})
+	});
 ```
 is the same as
 ```php
 $tipsy->router()
 	->when('/about', function() {
 		echo 'I am a little boy.';
-	})
+	});
 ```
 
 
@@ -151,21 +151,21 @@ Here are a few different ways to define the home page using the methods describe
 $tipsy->router()
 	->when('', function() {
 		echo 'Here I am';
-	})
+	});
 ```
 is the same as
 ```php
 $tipsy->router()
 	->when('/', function() {
 		echo 'Here I am';
-	})
+	});
 ```
 is the same as
 ```php
 $tipsy->router()
 	->home(function() {
 		echo 'Here I am';
-	})
+	});
 ```
 is the same as
 ```php
