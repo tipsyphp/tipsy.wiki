@@ -1,27 +1,27 @@
 Tipsy is an MVW (Model, View, Whatever) PHP framework inspired by [AngularJS](https://angularjs.org/).
 
 
----
+## Basic Usage
 
-#### Create a new instance of Tipsy
+##### Create a new instance of Tipsy
 
 ```php
-$t = new Tipsy;
+$tipsy = new Tipsy;
 ```
 
-#### Add a route / page
+##### Add a route / page
 Routes can be closures, classes, or class instances. Here we create a route using a closure, and assign the internal **$Scope** and **$View** properties.
 
 ```php
-$t->router()
+$tipsy->router()
 	->when('/', function($Scope, $View) {
 		$Scope->user = 'Devin';
 		$View->display('home');
 	});
 ```
 
-#### Templates
-All templates are **PHTML**. An example home.phtml
+##### Create a View
+All views are **PHTML**. An example home.phtml
 
 ```phtml
 <div class="content">
@@ -29,33 +29,10 @@ All templates are **PHTML**. An example home.phtml
 </div>
 ```
 
-
-
-
-#### Start Tipsy
-Once you have defined your models and routes you can start the process like below.
+##### Start Tipsy
+Once you have defined your stuff you can start the process like below.
 
 ```php
-$t->start();
+$tipsy->start();
 ```
 
-
-## Other stuff
-
-#### PHP Short Tags
-If you are using templates, I highly recommend enabling PHP short tags. It will save you lots of time when working with variables.
-
-```php
-<?php echo $something ?>			// A normal opening tags, output, and closing
-<?=$something?>						// A short tag, out, and closing
-```
-
-To enable short tags, add the following line to your **php.ini**
-```ini
-short_open_tag = On
-```
-
-Or you can add it using an Apache **.htaccess**
-```
-php_value short_open_tag On
-```
