@@ -1,7 +1,7 @@
 Models can be defined as external classes, or as internal models.
 
-## Models
+## External Classes
 
-## 
+## Internal Models
 
 ## Database Objects
