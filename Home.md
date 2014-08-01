@@ -29,7 +29,7 @@ $tipsy->router()
 ```
 
 ##### 4. Create a View
-All views are PHTML. Create a file called **home.phtml**
+All views are [phtml](https://github.com/arzynik/Tipsy/wiki/phtml). Create a file called **home.phtml**
 
 ```phtml
 <div class="content">
