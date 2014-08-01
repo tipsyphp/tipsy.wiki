@@ -221,7 +221,7 @@ Options +Followsymlinks -Indexes
 
 ReWriteRule .* - [F] 
 
-RewriteCond %{REQUEST_FILENAME}        !-f
-RewriteCond %{REQUEST_FILENAME}        !-d
-RewriteRule ^(.+)$                    index.php?__url=$1 [L,QSA]
+RewriteCond %{REQUEST_FILENAME}		!-f
+RewriteCond %{REQUEST_FILENAME}		!-d
+RewriteRule ^(.+)			$index.php?__url=$1 [L,QSA]
 ```
