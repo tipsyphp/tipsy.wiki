@@ -66,8 +66,17 @@ The router supports any amount of routes, methods, and can be chained.
 Used for defining a route with any method.
 
 ```php
-$tipsy->router()->when(function() {
-	echo 'Hello';
+$tipsy->router()->when('hello',function() {
+	echo 'World';
+});
+```
+
+#### Home
+Used for specifying the default page
+
+```php
+$tipsy->router()->home(function() {
+	echo 'Honey, Im home!';
 });
 ```
 
@@ -92,7 +101,7 @@ $tipsy->router()->otherwise(function() {
 #### Method Chaining
 ```php
 $tipsy->router()
-	->when('home', function() {
+	->home(function() {
 		echo 'Sup home boy';
 	})
 	->when('cats', function() {
@@ -132,9 +141,24 @@ $tipsy->router()
 		echo 'Here I am';
 	})
 ```
-
-
-
+is the same as
+```php
+$tipsy->router()
+	->home(function() {
+		echo 'Here I am';
+	})
+```
+is the same as
+```php
+$tipsy->router()
+	->when([
+		'route' => '',
+		'method' => '*',
+		'controller' => function() {
+			echo 'Here I am';
+		}
+	]);
+```
 
 ## Dependency Injection
 Tipsy allows easy reference of a bunch of different services and models used within itself using [DI](https://docs.angularjs.org/guide/di).
