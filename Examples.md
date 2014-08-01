@@ -1,0 +1,3 @@
+This repo contains a few examples to get you started. Check them out [here](https://github.com/arzynik/Tipsy/tree/master/examples).
+
+These examples all use composer, and composers [autoloader class](https://github.com/arzynik/Tipsy/wiki/Installation#run-the-composer-install-command). If you don't want to bother with composer, change the `require_once` lines and [manually install Tipsy](https://github.com/arzynik/Tipsy/wiki/Installation#manual-installation).
