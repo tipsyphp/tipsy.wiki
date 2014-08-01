@@ -52,3 +52,22 @@ Or you can add it using an Apache **.htaccess**
 ```
 php_value short_open_tag On
 ```
+
+
+
+## Apache Mod Rewrite
+Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. In order to tell Apache to forward all pages to your index file, create a **.htaccess** file.
+
+
+```apache
+allow from all
+
+RewriteEngine on
+Options +Followsymlinks -Indexes
+
+ReWriteRule .* - [F] 
+
+RewriteCond %{REQUEST_FILENAME}		!-f
+RewriteCond %{REQUEST_FILENAME}		!-d
+RewriteRule ^(.+)					$index.php?__url=$1 [L,QSA]
+```
