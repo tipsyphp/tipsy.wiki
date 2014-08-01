@@ -3,6 +3,14 @@ Tipsy is an MVW (Model, View, Whatever) PHP framework inspired by [AngularJS](ht
 
 ## Basic Usage
 
+##### Include Tipsy
+See [Installation](https://github.com/arzynik/Tipsy/wiki/Installation) for more information. 
+
+```php
+require_once 'Tipsy.php';
+use Tipsy\Tipsy;
+```
+
 ##### Create a new instance of Tipsy
 
 ```php
@@ -35,4 +43,3 @@ Once you have defined your stuff you can start the process like below.
 ```php
 $tipsy->start();
 ```
-
