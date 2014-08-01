@@ -137,7 +137,7 @@ $tipsy->router()
 
 
 ## Dependency Injection
-Tipsy allows easy reference of a bunch of different services and models used within itself.
+Tipsy allows easy reference of a bunch of different services and models used within itself using [DI](https://docs.angularjs.org/guide/di).
 
 #### Services
 For a list of all available services, see [Services](https://github.com/arzynik/Tipsy/wiki/Services).
