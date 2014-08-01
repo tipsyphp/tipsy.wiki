@@ -7,9 +7,13 @@
 $friends = ['bob','jim','katie'];
 
 // loop through the data and output
+echo '<div class="friends">';
+
 foreach ($friends as $friend) {
 	echo '<b>'.$friend.'<b> is my friend.<br>';
 }
+
+echo '</div>';
 ```
 
 #### PHP & PHTML Example
@@ -22,7 +26,9 @@ $Scope->display('friends');
 
 ###### friends.phtml
 ```phtml
-<? foreach ($friends as $friend) : ?>
-	<b><?=$friend?><b> is my friend.<br>
-<? endforeach ; ?>
+<div class="friends">
+	<? foreach ($friends as $friend) : ?>
+		<b><?=$friend?><b> is my friend.<br>
+	<? endforeach ; ?>
+</div>
 ```
