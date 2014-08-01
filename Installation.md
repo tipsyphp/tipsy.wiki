@@ -37,3 +37,23 @@ Add the below line to your bootloader or main file.
 ```php
 require_once 'Tipsy.php';
 ```
+
+----
+## PHP Short Tags
+
+If you are using templates, I highly recommend enabling PHP short tags. It will save you lots of time when working with variables.
+
+```php
+<?php echo $something ?>			// A normal opening tags, output, and closing
+<?=$something?>						// A short tag, out, and closing
+```
+
+To enable short tags, add the following line to your **php.ini**
+```ini
+short_open_tag = On
+```
+
+Or you can add it using an Apache **.htaccess**
+```
+php_value short_open_tag On
+```
