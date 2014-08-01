@@ -3,7 +3,7 @@ Tipsy is an MVW (Model, View, Whatever) PHP framework inspired by [AngularJS](ht
 
 ## Basic Usage
 
-##### Include Tipsy
+##### 1. Include Tipsy
 See [Installation](https://github.com/arzynik/Tipsy/wiki/Installation) for more information. 
 
 ```php
@@ -11,13 +11,13 @@ require_once 'Tipsy.php';
 use Tipsy\Tipsy;
 ```
 
-##### Create a new instance of Tipsy
+##### 2. Create a new instance of Tipsy
 
 ```php
 $tipsy = new Tipsy;
 ```
 
-##### Add a route / page
+##### 3. Add a route / page
 Routes can be closures, classes, or class instances. Here we create a route using a closure, and assign the internal **$Scope** and **$View** properties.
 
 ```php
@@ -28,7 +28,7 @@ $tipsy->router()
 	});
 ```
 
-##### Create a View
+##### 4. Create a View
 All views are PHTML. Create a file called **home.phtml**
 
 ```phtml
@@ -37,7 +37,7 @@ All views are PHTML. Create a file called **home.phtml**
 </div>
 ```
 
-##### Start Tipsy
+##### 5. Start Tipsy
 Once you have defined your stuff you can start the process like below.
 
 ```php
