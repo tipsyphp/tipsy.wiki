@@ -1,0 +1,28 @@
+**.phtml** differs from **.php** in that it is primarily for templating and views rather than scripts or code. The language itself is the same, however in phtml, it is mostly html, rather than php. This helps separate your types of code so that frontend and backend developers can better find what they need.
+
+#### PHP only example
+
+```php
+// assign the data
+$friends = ['bob','jim','katie'];
+
+// loop through the data and output
+foreach ($friends as $friend) {
+	echo '<b>'.$friend.'<b> is my friend.<br>';
+}
+```
+
+#### PHP & PHTML Example
+
+###### friends.php
+```php
+$Scope->friends = ['bob','jim','katie'];
+$Scope->display('friends');
+```
+
+###### friends.phtml
+```phtml
+<? foreach ($friends as $friend) : ?>
+	<b><?=$friend?><b> is my friend.<br>
+<? endforeach ; ?>
+```
