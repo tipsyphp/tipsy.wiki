@@ -126,8 +126,27 @@ $tipsy->router()
 	]);
 ```
 
-## Home & route aliases
-Tipsy automatically removes the first forward slash so that "" and "/" are equal. As are "home" and "/home". Example:
+## Route aliases
+Tipsy automatically removes the first forward slash so that "about" and "/about" are the same.
+Example:
+```php
+$tipsy->router()
+	->when('about', function() {
+		echo 'I am a little boy.';
+	})
+```
+is the same as
+```php
+$tipsy->router()
+	->when('/about', function() {
+		echo 'I am a little boy.';
+	})
+```
+
+
+## Home, and other ways to do things
+Here are a few different ways to define the home page using the methods described above.
+
 ```php
 $tipsy->router()
 	->when('', function() {
