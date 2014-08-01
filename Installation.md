@@ -60,14 +60,8 @@ Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']`
 
 
 ```apache
-allow from all
-
 RewriteEngine on
-Options +Followsymlinks -Indexes
-
-ReWriteRule .* - [F] 
-
 RewriteCond %{REQUEST_FILENAME}		!-f
 RewriteCond %{REQUEST_FILENAME}		!-d
-RewriteRule ^(.+)					$index.php?__url=$1 [L,QSA]
+RewriteRule ^(.*)					index.php?__url=$1 [L,QSA]
 ```
