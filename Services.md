@@ -1,4 +1,4 @@
-Tipsy uses Dependency Injection to allow easy access to services. 
+Tipsy uses Dependency Injection to allow easy access to services. Services act as static models that are the same instance throughout the Tipsy instance.
 
 ## Available Services
 
