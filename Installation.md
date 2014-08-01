@@ -44,8 +44,8 @@ require_once 'Tipsy.php';
 If you are using templates, I highly recommend enabling PHP short tags. It will save you lots of time when working with variables.
 
 ```php
-<?php echo $something ?>			// A normal opening tags, output, and closing
-<?=$something?>						// A short tag, out, and closing
+<?php echo $something ?>			// A normal opening tag, output, and closing
+<?=$something?>						// A short tag, output, and closing
 ```
 
 To enable short tags, add the following line to your **php.ini**
