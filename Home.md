@@ -21,7 +21,7 @@ $tipsy->router()
 ```
 
 ##### Create a View
-All views are **PHTML**. An example home.phtml
+All views are PHTML. Create a file called **home.phtml**
 
 ```phtml
 <div class="content">
