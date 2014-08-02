@@ -1,6 +1,6 @@
 This repo contains a few examples to get you started. Check them out [here](https://github.com/arzynik/Tipsy/tree/master/examples).
 
-These examples all use composer, and composer's [autoloader class](https://github.com/arzynik/Tipsy/wiki/Installation#run-the-composer-install-command). You can Tipsy and the autoloader from the command line.
+These examples all use composer, and composer's [autoloader class](https://github.com/arzynik/Tipsy/wiki/Installation#run-the-composer-install-command). You can download Tipsy and the autoloader from the command line like below.
 
 
 ```sh
