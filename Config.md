@@ -66,3 +66,10 @@ version=0.01
 path=
 layout=LayoutTest
 ```
+
+
+#### Multiple INI files using wildcards
+```php
+// Tell tipsy to read all ini files in config
+$tipsy->config('config/*.ini');
+```
