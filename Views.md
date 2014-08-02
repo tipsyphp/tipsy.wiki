@@ -82,6 +82,15 @@ $tipsy->router()
 ```
 
 
+#### Displaying a partial template
+By accessing the **$this** variable you can access the current $View service.
+
+```phtml
+<b>Some stuff</b>
+<? $this->display('stuff'); ?>
+```
+
+
 #### Adding paths in config
 You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/arzynik/Tipsy/wiki/Config).
 
