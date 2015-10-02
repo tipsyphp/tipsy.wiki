@@ -1,0 +1,39 @@
+### Dynamic
+```php
+$t = new Tipsy\Tipsy;
+$r->router()->home(function() {
+    echo "it's good to be home";
+});
+$t->start();
+```
+
+### Static
+```php
+Tipsy\Tipsy::router()->home(function() {
+    echo "it's good to be home";
+});
+Tipsy\Tipsy::start();
+```
+
+or
+
+```php
+use Tipsy;
+Tipsy::router()->home(function() {
+    echo "it's good to be home";
+});
+Tipsy::start();
+```
+
+
+### Combining both
+You probably only need this if you are doing weird stuff.
+
+```php
+use Tipsy;
+$tipsy = Tipsy::app();
+$tipsy->router()->home(function() {
+    echo "it's good to be home";
+});
+Tipsy::start();
+```
