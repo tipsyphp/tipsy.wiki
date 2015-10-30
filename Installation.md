@@ -31,9 +31,9 @@ use Tipsy\Tipsy;
 ```
 
 ## Manual Installation
-Download and copy [Tipsy.php](https://github.com/arzynik/Tipsy/blob/master/src/Tipsy/Tipsy.php) to your library path.
+Download and copy [the src directory](https://github.com/arzynik/Tipsy/blob/master/src/Tipsy/) to your library path.
 
-Add the below line to your bootloader or main file.
+Add the below line to your bootloader or main file, making sure to point to the correct path.
 ```php
 require_once 'Tipsy.php';
 ```
