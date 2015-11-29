@@ -1,4 +1,4 @@
-Services in Tipsy are static models. They are accessible in the same ways as the built in services and models.
+Services in Tipsy are static objects. They are accessible in the same ways as [Built in Services](https://github.com/arzynik/tipsy/wiki/Built-in-Services).
 
 ```php
 $tipsy->service('Service', [
