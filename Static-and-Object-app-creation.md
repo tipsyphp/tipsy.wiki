@@ -1,4 +1,4 @@
-### Dynamic
+### Object
 ```php
 $t = new Tipsy\Tipsy;
 $r->router()->home(function() {
