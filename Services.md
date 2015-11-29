@@ -1,13 +1,43 @@
-Services in Tipsy are static objects. They are accessible in the same ways as [Built in Services](https://github.com/arzynik/tipsy/wiki/Built-in-Services).
+Services in Tipsy are static objects. They are accessible in the same ways as [Built in Services](https://github.com/arzynik/tipsy/wiki/Built-in-Services). Services can be arrays, closures, classes or class instances. 
 
+
+#### Array
 ```php
 $tipsy->service('Service', [
-	hello => function() {
-		return 'world';
+	stuff => function() {
+		// some stuff
 	}
 ]);
-$tipsy->router()
-	->home(function($Service) {
-		echo $Service->hello();
-	});
+```
+
+#### Closure Function
+```php
+$tipsy->service('Service', function() {
+	$service = [
+		stuff => function() {
+			// some stuff
+		}
+	];
+	return $service;
+);
+```
+
+#### External Class
+```php
+class Service extends Tipsy\Service {
+	public function stuff() {
+		// stuff
+	}
+}
+$tipsy->service('Service');
+```
+
+#### Class Instance
+```php
+class Service extends Tipsy\Service {
+	public function stuff() {
+		// stuff
+	}
+}
+$tipsy->service('Service', new Service);
 ```
