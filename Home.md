@@ -7,8 +7,7 @@ Tipsy is an MVW (Model, View, Whatever) PHP framework inspired by [AngularJS](ht
 See [Installation](https://github.com/arzynik/Tipsy/wiki/Installation) for more information. 
 
 ```php
-require_once 'Tipsy.php';
-use Tipsy\Tipsy;
+composer require arzynik/tipsy
 ```
 
 ##### 2. Create a new instance of Tipsy
