@@ -12,9 +12,9 @@ $tipsy->service('Service', [
 
 #### Closure Function
 ```php
-$tipsy->service('Service', function() {
+$tipsy->service('Service', function($View) {
 	$service = [
-		stuff => function() {
+		stuff => function() use ($View) {
 			// some stuff
 		}
 	];
