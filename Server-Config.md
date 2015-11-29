@@ -1,6 +1,6 @@
 ## PHP Short Tags
 
-If you are using templates, I highly recommend enabling PHP short tags. It will save you lots of time when working with variables. For more information, see [phtml](https://github.com/arzynik/Tipsy/wiki/phtml).
+If you are using templates, I highly recommend enabling PHP short tags. It will save you lots of time when working with variables. For more information, see [PHTML View Templates](https://github.com/arzynik/tipsy/wiki/PHTML-View-Templates).
 
 To enable short tags, add the following line to your **php.ini**
 ```ini
