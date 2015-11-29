@@ -41,5 +41,5 @@ All views are [PHTML View Templates](https://github.com/arzynik/tipsy/wiki/PHTML
 Once you have defined your stuff you can start the process like below.
 
 ```php
-$tipsy->start();
+$tipsy->run();
 ```
