@@ -18,3 +18,5 @@ Include Tipsy using composer's autoload
 require_once __DIR__ . '/../vendor/autoload.php';
 use Tipsy\Tipsy;
 ```
+
+Read [Server Config](https://github.com/arzynik/tipsy/wiki/Server-Config) for more info on how to setup your web server.
