@@ -1,6 +1,6 @@
 Middleware allows you to intercept or execute services before the app runs. Use the `run` function as you would construct.
 
-#### Login service example
+#### Login middleware example
 ```php
 $tipsy = new Tipsy\Tipsy;
 
