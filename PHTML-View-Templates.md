@@ -9,7 +9,7 @@ Because most of the code is html, it is common to use [Short Tags](http://php.ne
 <?=$something?>						// A short tag, output, and closing
 ```
 
-For more information on how to enable them if you don't already have them, see [PHP Short Tags](https://github.com/arzynik/Tipsy/wiki/Installation#php-short-tags)
+For more information on how to enable them if you don't already have them, see [PHP Short Tags](https://github.com/arzynik/tipsy/wiki/Server-Config#php-short-tags)
 
 #### Alternative syntax for control structures
 Reading html and looking for closing braces, it can be a pain. I recommend using the [alternative syntax](http://php.net/manual/en/control-structures.alternative-syntax.php) to make the code more readable.
