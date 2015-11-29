@@ -1,4 +1,4 @@
-Tipsy uses [Dependency Injection](https://docs.angularjs.org/guide/di) to allow easy access to services. Services act as static models that are the same instance throughout the Tipsy instance.
+Tipsy uses [Dependency Injection](https://github.com/arzynik/tipsy/wiki/Dependency-Injection) to allow easy access to services. Services act as static models that are the same instance throughout the Tipsy instance.
 
 ## Available Services
 
