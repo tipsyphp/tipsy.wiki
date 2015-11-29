@@ -1,3 +1,5 @@
+The Tipsy app can be accessed either by it's static methods, object methods, or a combination of both.
+
 ### Object
 ```php
 $t = new Tipsy\Tipsy;
