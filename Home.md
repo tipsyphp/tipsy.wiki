@@ -43,3 +43,7 @@ Once you have defined your stuff you can start the process like below.
 ```php
 $tipsy->run();
 ```
+
+---
+
+For more detailed examples see [Examples](https://github.com/arzynik/tipsy/wiki/Examples).
