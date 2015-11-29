@@ -13,6 +13,7 @@ composer require arzynik/tipsy
 ##### 2. Create a new instance of Tipsy
 
 ```php
+use Tipsy\Tipsy;
 $tipsy = new Tipsy;
 ```
 
