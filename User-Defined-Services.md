@@ -11,6 +11,8 @@ $tipsy->service('Service', [
 ```
 
 #### Closure Function
+Using a closure allows for the use of [Dependency Injection](https://github.com/arzynik/tipsy/wiki/Dependency-Injection) as you can see with this `$View` example.
+
 ```php
 $tipsy->service('Service', function($View) {
 	$service = [
