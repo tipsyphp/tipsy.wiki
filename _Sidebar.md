@@ -1,4 +1,4 @@
-
+1. [Contents](https://github.com/arzynik/tipsy/wiki)
 1. [Getting Started](https://github.com/arzynik/tipsy/wiki/Getting-Started)
   1. [Server Config](https://github.com/arzynik/tipsy/wiki/Server-Config)
   1. [Installation](https://github.com/arzynik/Tipsy/wiki/Installation)
