@@ -1,4 +1,4 @@
-All example code is provided in their own repo with 1 click installs provided by Heroku.
+All example code is provided in their own repo with 1 click deployments provided by Heroku.
 
 
 - [Hello World](https://github.com/arzynik/tipsy-hello-world) - A very simple Tipsy example using Apache.
