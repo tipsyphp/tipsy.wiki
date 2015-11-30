@@ -6,7 +6,7 @@ $t = new Tipsy\Tipsy;
 $r->router()->home(function() {
     echo "it's good to be home";
 });
-$t->start();
+$t->run();
 ```
 
 ### Static
@@ -14,7 +14,7 @@ $t->start();
 Tipsy\Tipsy::router()->home(function() {
     echo "it's good to be home";
 });
-Tipsy\Tipsy::start();
+Tipsy\Tipsy::run();
 ```
 
 or
@@ -24,7 +24,7 @@ use Tipsy\Tipsy;
 Tipsy::router()->home(function() {
     echo "it's good to be home";
 });
-Tipsy::start();
+Tipsy::run();
 ```
 
 
@@ -37,5 +37,5 @@ $tipsy = Tipsy::app();
 $tipsy->router()->home(function() {
     echo "it's good to be home";
 });
-Tipsy::start();
+Tipsy::run();
 ```
