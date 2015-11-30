@@ -20,7 +20,7 @@ Tipsy\Tipsy::start();
 or
 
 ```php
-use Tipsy;
+use Tipsy\Tipsy;
 Tipsy::router()->home(function() {
     echo "it's good to be home";
 });
@@ -32,7 +32,7 @@ Tipsy::start();
 You probably only need this if you are doing weird stuff.
 
 ```php
-use Tipsy;
+use Tipsy\Tipsy;
 $tipsy = Tipsy::app();
 $tipsy->router()->home(function() {
     echo "it's good to be home";
