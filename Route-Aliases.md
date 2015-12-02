@@ -1,4 +1,4 @@
-Aliases allow you to map one or multiple existing routes to new routes
+Aliases allow you to map one or multiple existing routes to new routes.
 
 
 ```php
@@ -11,3 +11,17 @@ $tipsy->run();
 ```
 
 When requesting **item/1/edit** it will echo **1**.
+
+Aliases also take over the methods of the parent, so you can have multiple separate  methods using the same alias.
+
+```php
+$tipsy->router()
+	->post('item/edit/:id', function($Params) {
+		// save the item
+	})
+	->get('item/edit/:id', function($Params) {
+		// retrieve the item
+	})
+	->alias('item/:id/edit', 'item/edit/:id');
+$tipsy->run();
+```
