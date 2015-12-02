@@ -5,6 +5,7 @@
 1. [App](https://github.com/arzynik/tipsy/wiki/App)
 1. [Config](https://github.com/arzynik/tipsy/wiki/Config)
 1. [Routes](https://github.com/arzynik/tipsy/wiki/Routes)
+  1. [Aliases](https://github.com/arzynik/tipsy/wiki/Route-Aliases)
   1. [Dependency Injection](https://github.com/arzynik/tipsy/wiki/Dependency-Injection)
 1. [Services](https://github.com/arzynik/tipsy/wiki/Services)
   1. [User Defined Services](https://github.com/arzynik/tipsy/wiki/User-Defined-Services)
