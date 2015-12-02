@@ -56,6 +56,8 @@ $tipsy->router()
 	});
 ```
 
+---
+
 #### Request
 The HTTP request service. Access to request variables or JSON data. Data is accessible by it's properties/
 
@@ -66,9 +68,13 @@ The HTTP request service. Access to request variables or JSON data. Data is acce
 - `path()` - returns the path of the request
 - `url` - returns the full path including hostname
 
+###### GET /?var=test
+
 ```php
 $tipsy->router()
-	->post('post', function($Request) {
-		echo $Request->something;
+	->get('/', function($Request) {
+		echo $Request->var;
 	});
 ```
+
+###### test
