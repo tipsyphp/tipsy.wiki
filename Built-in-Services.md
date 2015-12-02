@@ -57,10 +57,18 @@ $tipsy->router()
 ```
 
 #### Request
-The HTTP request service. Access to request variables or JSON post data.
+The HTTP request service. Access to request variables or JSON data. Data is accessible by it's properties/
+
+**Methods**
+- `base()` - returns the basepath of the script
+- `host()` - returns the hostname
+- `loc($x)` - returns the path piece from the path
+- `path()` - returns the path of the request
+- `url` - returns the full path including hostname
+
 ```php
 $tipsy->router()
 	->post('post', function($Request) {
-		var_dump($Request); // will print everything typically in $_POST
+		echo $Request->something;
 	});
 ```
