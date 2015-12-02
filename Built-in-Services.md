@@ -47,14 +47,21 @@ $tipsy->router()
 	});
 ```
 
+---
+
 #### Params
 Access to route params. Anything that starts with "**:**" will populate this service.
+
+###### GET /user/devin
+
 ```php
 $tipsy->router()
 	->when('user/:id', function($Params) {
 		echo $Params->id;
 	});
 ```
+
+###### devin
 
 ---
 
