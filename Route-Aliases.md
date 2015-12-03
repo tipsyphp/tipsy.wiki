@@ -12,6 +12,8 @@ $tipsy->run();
 
 When requesting **item/1/edit** it will echo **1**.
 
+---
+
 Aliases also take over the methods of the parent, so you can have multiple separate  methods using the same alias.
 
 ```php
