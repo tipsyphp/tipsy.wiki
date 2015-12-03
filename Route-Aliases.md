@@ -1,4 +1,4 @@
-Aliases allow you to map one or multiple existing routes to new routes.
+Aliases allow you to map one or multiple existing routes to new routes. When creating an alias, each **From Param** is mapped to the **To Param** you provide.
 
 
 ```php
