@@ -24,4 +24,5 @@ Tipsy is an MVW (Model, View, Whatever) PHP micro framework inspired by [Angular
 1. [Views](https://github.com/arzynik/tipsy/wiki/Views)
   1. [PHTML](https://github.com/arzynik/tipsy/wiki/PHTML-View-Templates)
 1. [Examples](https://github.com/arzynik/tipsy/wiki/Examples)
+1. [Plugins](https://github.com/arzynik/tipsy/wiki/Plugins)
 1. [About](https://github.com/arzynik/tipsy/wiki/About)
