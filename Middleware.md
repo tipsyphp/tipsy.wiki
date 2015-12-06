@@ -26,8 +26,8 @@ $tipsy->run();
 #### A middleware closure using dependency injection
 ```php
 $tipsy->middleware(function($Request) {
-	if ($Request->loc() == 'logout') {
-		// do stuff
+	if ($Request->loc() == 'api') {
+		// do special login stuff for any /api/* url
 	}
 });
 ```
