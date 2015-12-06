@@ -20,3 +20,14 @@ $tipsy->router()->home(function($LoginService) {
 
 $tipsy->run();
 ```
+
+
+
+#### A middleware closure using dependency injection
+```php
+$tipsy->middleware(function($Request) {
+	if ($Request->loc() == 'logout') {
+		// do stuff
+	}
+});
+```
