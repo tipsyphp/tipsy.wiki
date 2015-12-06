@@ -43,3 +43,12 @@ class Service extends Tipsy\Service {
 }
 $tipsy->service('Service', new Service);
 ```
+
+
+#### Anonymous Class
+```php
+$tipsy->service('Service', new class() extends Tipsy\Service {
+	public function stuff() {
+	}
+});
+```
