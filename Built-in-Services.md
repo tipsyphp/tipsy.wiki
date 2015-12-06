@@ -85,3 +85,23 @@ $tipsy->router()
 ```
 
 ###### test
+
+
+-----
+
+#### Db
+Db provides basic database connectivity.
+
+```php
+$tipsy->config([db => [url => 'mysql://user:pass@host:port/database']]);
+//or
+$tipsy->config([db => [
+	host => 'host',
+	user => 'user',
+	pass => 'pass',
+	port => 'port',
+	database => 'database',
+	driver => 'mysql'
+]);
+$tipsy->db()->query('select * from stuff');
+```
