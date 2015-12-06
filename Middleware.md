@@ -1,4 +1,4 @@
-Middleware allows you to intercept or execute services before the app runs. Use the `run` function as you would construct.
+Middleware allows you to intercept or execute services before the app runs. Use the `run` function as you would construct. Middleware supports the same definitions as [Services](https://github.com/arzynik/tipsy/wiki/User-Defined-Services).
 
 #### Login middleware example
 ```php
