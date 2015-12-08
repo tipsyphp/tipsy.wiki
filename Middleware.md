@@ -21,9 +21,12 @@ $tipsy->router()->home(function($LoginService) {
 $tipsy->run();
 ```
 
-
+---
 
 #### A middleware closure using dependency injection
+
+This will create the middleware and run it immediately.
+
 ```php
 $tipsy->middleware(function($Request) {
 	if ($Request->loc() == 'api') {
