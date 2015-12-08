@@ -9,6 +9,8 @@ $r->router()->home(function() {
 $t->run();
 ```
 
+---
+
 ### Static
 ```php
 Tipsy\Tipsy::router()->home(function() {
@@ -27,6 +29,7 @@ Tipsy::router()->home(function() {
 Tipsy::run();
 ```
 
+---
 
 ### Combining both
 You probably only need this if you are doing weird stuff.
