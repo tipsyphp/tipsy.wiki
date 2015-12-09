@@ -11,12 +11,12 @@ var_dump($tipsy->config());
 
 #### Database hostname
 ```php
-echo $tipsy->config()->db->host;
+echo $tipsy->config()['db']['host'];
 ```
 
 ## Setting the config
 
-You can set the config in a config file, multiple config files, or at any point durring execution.
+You can set the config in a config file, multiple config files, or at any point during execution.
 
 #### Execution
 ```php
