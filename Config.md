@@ -41,3 +41,25 @@ $tipsy->config('config/*.ini');
 $tipsy->config('config/*.yml');
 $tipsy->config('config/*');
 ```
+
+---
+
+## Example configs
+
+```yml
+db:
+  user: username
+  pass: password
+  driver: mysql
+
+view:
+  path: views
+```
+
+```ini
+[db]
+host=localhost
+
+[view]
+layout=default
+```
