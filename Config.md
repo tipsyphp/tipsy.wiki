@@ -14,6 +14,8 @@ var_dump($tipsy->config());
 echo $tipsy->config()['db']['host'];
 ```
 
+---
+
 ## Setting the config
 
 You can set the config in a config file, multiple config files, or at any point during execution.
@@ -41,35 +43,14 @@ host=localhost
 path=views
 ```
 
-#### Multiple INI files
+#### Multiple files
 ```php
 // Tell tipsy to read the config files
-$tipsy->config('db.ini');
-$tipsy->config('config.ini');
-```
+$tipsy->config('production.ini');
+$tipsy->config('plugins.yml');
 
-```ini
-; File located at db.ini
-[db]
-host=localhost
-user=root
-pass=root
-database=tipsy
-```
-
-```ini
-; File located at config.ini
-[tipsy]
-version=0.01
-
-[view]
-path=
-layout=LayoutTest
-```
-
-
-#### Multiple INI files using wildcards
-```php
-// Tell tipsy to read all ini files in config
+// use wildcard selectors
 $tipsy->config('config/*.ini');
+$tipsy->config('config/*.yml');
+$tipsy->config('config/*');
 ```
