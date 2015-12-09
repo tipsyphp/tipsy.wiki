@@ -28,8 +28,6 @@ $tipsy->config(['view' => [
 ]]);
 ```
 
----
-
 #### Include Files
 Tipsy supports both [INI](http://php.net/manual/en/function.parse-ini-file.php) and [YAML](http://yaml.org/) file formats.
 
