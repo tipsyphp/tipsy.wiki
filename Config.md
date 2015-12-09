@@ -28,22 +28,11 @@ $tipsy->config(['view' => [
 ]]);
 ```
 
-#### INI file
-```php
-// Tell tipsy to read the config file
-$tipsy->config('config.ini');
-```
+---
 
-```ini
-; File located at config.ini
-[db]
-host=localhost
+#### Include Files
+Tipsy supports both [INI](http://php.net/manual/en/function.parse-ini-file.php) and [YAML](http://yaml.org/) file formats.
 
-[view]
-path=views
-```
-
-#### Multiple files
 ```php
 // Tell tipsy to read the config files
 $tipsy->config('production.ini');
