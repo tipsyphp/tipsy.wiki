@@ -46,6 +46,8 @@ $tipsy->config('config/*');
 
 ## Example configs
 
+You can combine both INI and YML and it will [Recursive Replace](http://php.net/manual/en/function.array-replace-recursive.php) the config arrays.
+
 ```yml
 db:
   user: username
