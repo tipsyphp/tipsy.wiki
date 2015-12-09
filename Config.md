@@ -48,6 +48,8 @@ $tipsy->config('config/*');
 
 You can combine both INI and YML and it will [Recursive Replace](http://php.net/manual/en/function.array-replace-recursive.php) the config arrays.
 
+
+**In**
 ```yml
 db:
   user: username
@@ -64,4 +66,20 @@ host=localhost
 
 [view]
 layout=default
+```
+
+**Out**
+```json
+{
+  "db": {
+    "user": "username",
+    "pass": "password",
+    "driver": "mysql",
+    "host": "localhost"
+  },
+  "view": {
+    "path": "views",
+    "layout": "default"
+  }
+}
 ```
