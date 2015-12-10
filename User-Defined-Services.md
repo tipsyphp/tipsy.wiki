@@ -1,4 +1,4 @@
-Services in Tipsy are static objects. They are accessible in the same ways as [Built in Services](https://github.com/arzynik/tipsy/wiki/Built-in-Services). Services can be arrays, closures, classes or class instances. 
+Services in Tipsy are static objects. They are accessible in the same ways as [Built in Services](https://github.com/tipsyphp/tipsy/wiki/Built-in-Services). Services can be arrays, closures, classes or class instances. 
 
 
 #### Array
@@ -11,7 +11,7 @@ $tipsy->service('Service', [
 ```
 
 #### Closure Function
-Using a closure allows for the use of [Dependency Injection](https://github.com/arzynik/tipsy/wiki/Dependency-Injection) as you can see with this `$View` example.
+Using a closure allows for the use of [Dependency Injection](https://github.com/tipsyphp/tipsy/wiki/Dependency-Injection) as you can see with this `$View` example.
 
 ```php
 $tipsy->service('Service', function($View) {
