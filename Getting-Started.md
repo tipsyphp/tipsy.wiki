@@ -1,8 +1,8 @@
 ##### 1. Include Tipsy
-See [Installation](https://github.com/arzynik/Tipsy/wiki/Installation) for more information. 
+See [Installation](https://github.com/tipsyphp/Tipsy/wiki/Installation) for more information. 
 
 ```php
-composer require arzynik/tipsy
+composer require tipsyphp/tipsy
 ```
 
 ##### 2. Create a new instance of Tipsy
@@ -24,7 +24,7 @@ $tipsy->router()
 ```
 
 ##### 4. Create a View
-All views are [PHTML View Templates](https://github.com/arzynik/tipsy/wiki/PHTML-View-Templates). Create a file called **home.phtml**
+All views are [PHTML View Templates](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Templates). Create a file called **home.phtml**
 
 ```phtml
 <div class="content">
@@ -41,4 +41,4 @@ $tipsy->run();
 
 ---
 
-For more detailed examples see [Examples](https://github.com/arzynik/tipsy/wiki/Examples).
+For more detailed examples see [Examples](https://github.com/tipsyphp/tipsy/wiki/Examples).
