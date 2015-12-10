@@ -183,4 +183,4 @@ $tipsy->router()
 ## Routing URLs
 Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. I like to route all requests using a **.htaccess** file.
 
-For more information on how to set it up, see [Server Config](https://github.com/arzynik/tipsy/wiki/Server-Config#apache-mod-rewrite)
+For more information on how to set it up, see [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config#apache-mod-rewrite)
