@@ -1,4 +1,4 @@
-Tipsy does not come with a complicated tempting engine. All templates are [phtml](https://github.com/arzynik/tipsy/wiki/PHTML-View-Templates). It supports layouts as well as cascading include directories.
+Tipsy does not come with a complicated tempting engine. All templates are [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Templates). It supports layouts as well as cascading include directories.
 
 ## Examples
 
@@ -92,7 +92,7 @@ By accessing the **$this** variable you can access the current $View service.
 
 
 #### Adding paths in config
-You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/arzynik/Tipsy/wiki/Config).
+You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/tipsyphp/Tipsy/wiki/Config).
 
 ```php
 // Tell tipsy to read the config file
