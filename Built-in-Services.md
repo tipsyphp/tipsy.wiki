@@ -1,9 +1,9 @@
-Tipsy uses [Dependency Injection](https://github.com/arzynik/tipsy/wiki/Dependency-Injection) to allow easy access to services. Services act as static models that are the same instance throughout the Tipsy instance.
+Tipsy uses [Dependency Injection](https://github.com/tipsyphp/tipsy/wiki/Dependency-Injection) to allow easy access to services. Services act as static models that are the same instance throughout the Tipsy instance.
 
 ## Available Services
 
 #### View
-Allows access to the view renderer. For more information see [Views](https://github.com/arzynik/Tipsy/wiki/Views).
+Allows access to the view renderer. For more information see [Views](https://github.com/tipsyphp/Tipsy/wiki/Views).
 
 ```php
 $tipsy->router()
@@ -13,7 +13,7 @@ $tipsy->router()
 ```
 
 #### Scope
-The scope of the view. All variables are passes by reference to allow two way data binding. For more information see [Views](https://github.com/arzynik/Tipsy/wiki/Views).
+The scope of the view. All variables are passes by reference to allow two way data binding. For more information see [Views](https://github.com/tipsyphp/Tipsy/wiki/Views).
 
 ```php
 // Router PHP
