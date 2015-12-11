@@ -1,3 +1,50 @@
+
+---
+
+### Router methods
+The router supports any amount of routes, methods, and can be chained.
+
+##### When
+Used for defining a route with any method.
+
+```php
+$tipsy->router()->when('hello',function() {
+	echo 'World';
+});
+```
+
+##### Home
+Used for specifying the default page. This is equivalent to specifying an empty `''` or `'/'` when method.
+
+```php
+$tipsy->router()->home(function() {
+	echo 'Honey, Im home!';
+});
+```
+
+##### Get, Post, Put, Delete, or other methods
+Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
+
+```php
+$tipsy->router()->post(function() {
+	echo 'Yay! Posting stuff!';
+});
+$tipsy->router()->bacon(function() {
+	echo 'This is a bacon method!';
+});
+```
+
+##### Otherwise
+If no match is found, the otherwise function will be called. Used for default, or 404 pages.
+
+```php
+$tipsy->router()->otherwise(function() {
+	echo '404';
+});
+```
+
+---
+
 ### Route controller types
 Route controllers can be closures, external classes, internal controllers or class instances. 
 
@@ -71,52 +118,6 @@ $tipsy->router()
 		}
 	]);
 ```
-
----
-
-### Router methods
-The router supports any amount of routes, methods, and can be chained.
-
-##### When
-Used for defining a route with any method.
-
-```php
-$tipsy->router()->when('hello',function() {
-	echo 'World';
-});
-```
-
-##### Home
-Used for specifying the default page. This is equivalent to specifying an empty `''` or `'/'` when method.
-
-```php
-$tipsy->router()->home(function() {
-	echo 'Honey, Im home!';
-});
-```
-
-##### Get, Post, Put, Delete, or other methods
-Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
-
-```php
-$tipsy->router()->post(function() {
-	echo 'Yay! Posting stuff!';
-});
-$tipsy->router()->bacon(function() {
-	echo 'This is a bacon method!';
-});
-```
-
-##### Otherwise
-If no match is found, the otherwise function will be called. Used for default, or 404 pages.
-
-```php
-$tipsy->router()->otherwise(function() {
-	echo '404';
-});
-```
-
----
 
 ### Method Chaining
 The router methods return the router object to allow chaining.
