@@ -1,4 +1,4 @@
-1. [Contents](https://github.com/tipsyphp/tipsy/wiki)
+1. [Home](https://github.com/tipsyphp/tipsy/wiki)
 1. [Getting Started](https://github.com/tipsyphp/tipsy/wiki/Getting-Started)
   1. [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config)
   1. [Installation](https://github.com/tipsyphp/Tipsy/wiki/Installation)
