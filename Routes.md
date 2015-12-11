@@ -53,6 +53,7 @@ $tipsy->router()
 	});
 ```
 
+---
 
 #### Routing URLs
 Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. 
