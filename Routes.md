@@ -2,7 +2,7 @@
 The router supports any amount of routes, methods, and can be chained.
 
 ##### When
-Used for defining a route with any method.
+Accepts 2 parameters: **route** and **controller**. Used for defining a route that matches any method.
 
 ```php
 $tipsy->router()->when('hello',function() {
@@ -11,7 +11,7 @@ $tipsy->router()->when('hello',function() {
 ```
 
 ##### Home
-Used for specifying the default page. This is equivalent to specifying an empty `''` or `'/'` when method.
+Accepts 1 parameter: **controller**. Used for specifying the home page. This is equivalent to specifying an empty `''` or `'/'` when method.
 
 ```php
 $tipsy->router()->home(function() {
@@ -20,7 +20,7 @@ $tipsy->router()->home(function() {
 ```
 
 ##### Get, Post, Put, Delete, or other methods
-Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
+Accepts 2 parameters: **route** and **controller**. Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
 
 ```php
 $tipsy->router()->post(function() {
@@ -32,16 +32,13 @@ $tipsy->router()->bacon(function() {
 ```
 
 ##### Otherwise
-If no match is found, the otherwise function will be called. Used for default, or 404 pages.
+Accepts  parameter: **controller**. If no match is found, the otherwise function will be called. Used for default, or 404 pages.
 
 ```php
 $tipsy->router()->otherwise(function() {
 	echo '404';
 });
 ```
-
----
-
 
 ---
 
@@ -61,9 +58,26 @@ $tipsy->router()
 	});
 ```
 
+
 ---
 
-### Many ways to do things
+##### Defining using an array
+If the first argument of `when` is an array you can create more customized routes, including multiple comma separated methods.
+
+```php
+$tipsy->router()
+	->when([
+		'route' => 'update',
+		'method' => 'post,put',
+		'controller' => function() {
+			echo 'Updating content...';
+		}
+	]);
+```
+
+---
+
+##### Many ways to do things
 Here are a few different ways to define the home page using the methods described above.
 
 ```php
@@ -94,25 +108,6 @@ $tipsy->router()
 		'method' => '*',
 		'controller' => function() {
 			echo 'Here I am';
-		}
-	]);
-```
-
----
-
-
----
-
-##### Defining using an array
-You can create the route using an array to allow further customization, including multiple comma separated methods.
-
-```php
-$tipsy->router()
-	->when([
-		'route' => 'update',
-		'method' => 'post,put',
-		'controller' => function() {
-			echo 'Updating content...';
 		}
 	]);
 ```
