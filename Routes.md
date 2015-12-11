@@ -1,7 +1,7 @@
-## Route controller types
+### Route controller types
 Route controllers can be closures, external classes, internal controllers or class instances. 
 
-#### Closure Function
+##### Closure Function
 ```php
 $tipsy->router()
 	->when('/about', function() {
@@ -9,7 +9,7 @@ $tipsy->router()
 	});
 ```
 
-#### External Class
+##### External Class
 ```php
 // Define the Class
 class ClassController extends Tipsy\Controller {
@@ -25,7 +25,7 @@ $tipsy->router()
 	]);
 ```
 
-#### Internal Controller
+##### Internal Controller
 ```php
 // Define the Controller
 $tipsy->controller('InternalController', function() {
@@ -39,7 +39,7 @@ $tipsy->router()
 	]);
 ```
 
-#### Class Instance
+##### Class Instance
 ```php
 // Define the Controller
 class InstanceController extends Tipsy\Controller {
@@ -58,11 +58,26 @@ $tipsy->router()
 	]);
 ```
 
+##### Route as array
+You can create the route using an array to allow further customization, including multiple comma separated methods.
 
-## Route methods
+```php
+$tipsy->router()
+	->when([
+		'route' => 'update',
+		'method' => 'post,put',
+		'controller' => function() {
+			echo 'Updating content...';
+		}
+	]);
+```
+
+---
+
+### Router methods
 The router supports any amount of routes, methods, and can be chained.
 
-#### When
+##### When
 Used for defining a route with any method.
 
 ```php
@@ -71,8 +86,8 @@ $tipsy->router()->when('hello',function() {
 });
 ```
 
-#### Home
-Used for specifying the default page
+##### Home
+Used for specifying the default page. This is equivalent to specifying an empty `''` or `'/'` when method.
 
 ```php
 $tipsy->router()->home(function() {
@@ -80,17 +95,20 @@ $tipsy->router()->home(function() {
 });
 ```
 
-#### Get, Post, Put, Delete, or other methods
+##### Get, Post, Put, Delete, or other methods
 Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
 
 ```php
 $tipsy->router()->post(function() {
-	echo 'Yay! Stuff!';
+	echo 'Yay! Posting stuff!';
+});
+$tipsy->router()->bacon(function() {
+	echo 'This is a bacon method!';
 });
 ```
 
-#### Otherwise
-Used for default, or 404 pages.
+##### Otherwise
+If no match is found, the otherwise function will be called. Used for default, or 404 pages.
 
 ```php
 $tipsy->router()->otherwise(function() {
@@ -98,7 +116,11 @@ $tipsy->router()->otherwise(function() {
 });
 ```
 
-#### Method Chaining
+---
+
+### Method Chaining
+The router methods return the router object to allow chaining.
+
 ```php
 $tipsy->router()
 	->home(function() {
@@ -112,39 +134,9 @@ $tipsy->router()
 	});
 ```
 
-#### Route as array
-You can create the route using an array to allow further customization.
+---
 
-```php
-$tipsy->router()
-	->when([
-		'route' => 'update',
-		'method' => 'post,put',
-		'controller' => function() {
-			echo 'Updating content...';
-		}
-	]);
-```
-
-## Route aliases
-Tipsy automatically removes the first forward slash so that "about" and "/about" are the same.
-Example:
-```php
-$tipsy->router()
-	->when('about', function() {
-		echo 'I am a little boy.';
-	});
-```
-is the same as
-```php
-$tipsy->router()
-	->when('/about', function() {
-		echo 'I am a little boy.';
-	});
-```
-
-
-## Home, and other ways to do things
+### Many ways to do things
 Here are a few different ways to define the home page using the methods described above.
 
 ```php
@@ -179,8 +171,10 @@ $tipsy->router()
 	]);
 ```
 
+---
 
-## Routing URLs
-Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. I like to route all requests using a **.htaccess** file.
 
-For more information on how to set it up, see [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config#apache-mod-rewrite)
+### Routing URLs
+Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. 
+
+For more information on how to set up routing, see [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config)
