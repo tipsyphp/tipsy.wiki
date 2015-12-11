@@ -1,5 +1,7 @@
+The router supports any amount of routes, methods, and can be chained. A route controller can be a closure function, class name, tipsy controller, class instance, or anonymous class. See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-Types) for more information.
+
 ### Router methods
-The router supports any amount of routes, methods, and can be chained.
+
 
 ##### When
 Accepts 2 parameters: **route** and **controller**. Used for defining a route that matches any method.
