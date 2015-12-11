@@ -55,6 +55,20 @@ $tipsy->router()
 
 ---
 
+#### Dependency Injection
+All controllers support Dependency Injection of both [User Defined Services](https://github.com/tipsyphp/tipsy/wiki/User-Defined-Services) and [Built in Services](https://github.com/tipsyphp/tipsy/wiki/Built-in-Services).
+
+```php
+$tipsy->router()
+	->when('user/:id', function($Params, $View) {
+		$View->display('home', ['user' => $Params->id]);
+	});
+```
+
+See [Dependency Injection](https://github.com/tipsyphp/tipsy/wiki/Dependency-Injection) for more information.
+
+---
+
 #### Route Aliases
 Routes can be mapped from one route to another.
 
