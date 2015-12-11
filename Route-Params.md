@@ -5,8 +5,7 @@ $tipsy->router()->when('user/:name', function($Params) {
 	echo $Params->name;
 });
 ```
-
-[Route Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases) map params based on the Param Name
+[[Route Aliases|Route-Aliases]] map params based on the Param Name
 
 ```php
 $tipsy->router()->alias('group/:project/user/:name', 'user/:name');
