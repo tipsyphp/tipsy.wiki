@@ -33,9 +33,9 @@ Routes accept colon delimited params.
 $tipsy->router()->when('user/:name', function($Params) {
 	echo $Params->name;
 });
+```
 
 See [Route Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params) for more information.
-```
 
 ---
 
