@@ -1,6 +1,3 @@
-
----
-
 ### Router methods
 The router supports any amount of routes, methods, and can be chained.
 
@@ -118,6 +115,8 @@ $tipsy->router()
 		}
 	]);
 ```
+
+---
 
 ### Method Chaining
 The router methods return the router object to allow chaining.
