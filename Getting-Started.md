@@ -1,5 +1,5 @@
 ##### 1. Include Tipsy
-See [[Installation|Installation]] for more information. 
+See [[Installation]] for more information. 
 
 ```php
 composer require tipsyphp/tipsy
