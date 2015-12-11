@@ -61,7 +61,7 @@ $tipsy->router()
 
 ---
 
-##### Defining using an array
+### Defining using an array
 If the first argument of `when` is an array you can create more customized routes, including multiple comma separated methods.
 
 ```php
@@ -77,7 +77,7 @@ $tipsy->router()
 
 ---
 
-##### Many ways to do things
+### Other ways to do things
 Here are a few different ways to define the home page using the methods described above.
 
 ```php
@@ -112,7 +112,7 @@ $tipsy->router()
 	]);
 ```
 
-
+---
 
 ### Routing URLs
 Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. 
