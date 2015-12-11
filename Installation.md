@@ -2,8 +2,10 @@ See [Installing Composer](https://github.com/tipsyphp/tipsy/wiki/Installing-Comp
 
 Run the following command:
 ```sh
-composer require tipsyphp/tipsy
+composer require tipsyphp/tipsy --prefer-dist
 ```
+
+Or omit the `--prefer-dist` if you want to get the `tests` directory as well.
 
 Or if you prefer you can add it directly to your composer.json file and then run `composer install`
 
