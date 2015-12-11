@@ -7,6 +7,7 @@
 1. [Routes](https://github.com/tipsyphp/tipsy/wiki/Routes)
   1. [Methods](https://github.com/tipsyphp/tipsy/wiki/Route-Methods)
   1. [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-Types)
+  1. [Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params)
   1. [Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases)
   1. [Dependency Injection](https://github.com/tipsyphp/tipsy/wiki/Dependency-Injection)
   1. [Advanced Routing](https://github.com/tipsyphp/tipsy/wiki/Advanced-Routing)
