@@ -66,7 +66,7 @@ $tipsy->router()
     ->alias('item/:id/edit', 'item/edit/:id');
 ```
 
-See [Route-Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases) for more information.
+See [Route Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases) for more information.
 
 ---
 
