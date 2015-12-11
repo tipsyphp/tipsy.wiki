@@ -1,46 +1,28 @@
-The router supports any amount of routes, methods, and can be chained. A route controller can be a closure function, class name, tipsy controller, class instance, or anonymous class. See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-Types) for more information.
-
-### Router methods
-
-
-##### When
-Accepts 2 parameters: **route** and **controller**. Used for defining a route that matches any method.
+##### Methods
+The router supports any amount of routes, methods, and can be chained.
 
 ```php
-$tipsy->router()->when('hello',function() {
+$tipsy->router()->get('hello', function() {
 	echo 'World';
 });
 ```
 
-##### Home
-Accepts 1 parameter: **controller**. Used for specifying the home page. This is equivalent to specifying an empty `''` or `'/'` when method.
+See [Route Methods](https://github.com/tipsyphp/tipsy/wiki/Route-Methods) for more information.
+
+---
+
+##### Controllers
+A route controller can be a closure function, class name, tipsy controller, class instance, or anonymous class.
 
 ```php
-$tipsy->router()->home(function() {
-	echo 'Honey, Im home!';
+$tipsy->router()->when('some/page', new class() extends Tipsy\Controller {
+	public function init() {
+		echo 'Page';
+	}
 });
 ```
 
-##### Get, Post, Put, Delete, or other methods
-Accepts 2 parameters: **route** and **controller**. Used for defining a route with a specific method. You can use absolutely any method. Even made up ones.
-
-```php
-$tipsy->router()->post(function() {
-	echo 'Yay! Posting stuff!';
-});
-$tipsy->router()->bacon(function() {
-	echo 'This is a bacon method!';
-});
-```
-
-##### Otherwise
-Accepts  parameter: **controller**. If no match is found, the otherwise function will be called. Used for default, or 404 pages.
-
-```php
-$tipsy->router()->otherwise(function() {
-	echo '404';
-});
-```
+See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-Types) for more information.
 
 ---
 
