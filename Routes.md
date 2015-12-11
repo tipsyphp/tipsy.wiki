@@ -1,4 +1,4 @@
-##### Methods
+#### Methods
 The router supports any amount of routes, methods, and can be chained.
 
 ```php
@@ -11,7 +11,7 @@ See [Route Methods](https://github.com/tipsyphp/tipsy/wiki/Route-Methods) for mo
 
 ---
 
-##### Controllers
+#### Controllers
 A route controller can be a closure function, class name, tipsy controller, class instance, or anonymous class.
 
 ```php
@@ -26,7 +26,18 @@ See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-T
 
 ---
 
-### Method Chaining
+#### Route Params
+Routes accept params similar to [Express Routes](http://expressjs.com/en/4x/api.html#req).
+
+```php
+$tipsy->router()->when('user/:name', function($Params) {
+    echo $Params->name;
+});
+```
+
+---
+
+#### Method Chaining
 The router methods return the router object to allow chaining.
 
 ```php
@@ -45,7 +56,7 @@ $tipsy->router()
 
 ---
 
-### Defining using an array
+#### Advanced Routes
 If the first argument of `when` is an array you can create more customized routes, including multiple comma separated methods.
 
 ```php
@@ -61,7 +72,7 @@ $tipsy->router()
 
 ---
 
-### Other ways to do things
+#### Other ways to do things
 Here are a few different ways to define the home page using the methods described above.
 
 ```php
@@ -98,7 +109,7 @@ $tipsy->router()
 
 ---
 
-### Routing URLs
+#### Routing URLs
 Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. 
 
 For more information on how to set up routing, see [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config)
