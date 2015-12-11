@@ -7,7 +7,7 @@ composer require tipsyphp/tipsy --prefer-dist
 
 Or omit the `--prefer-dist` if you want to get the `tests` directory as well.
 
-Or if you prefer you can add it directly to your composer.json file and then run `composer install`
+If you prefer you can add it directly to your composer.json file and then run `composer install`
 
 ```javascript
 "require": {
