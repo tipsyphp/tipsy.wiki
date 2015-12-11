@@ -1,4 +1,4 @@
-Route controllers can be closures (functions), class names, controllers, class instances, arrays or anonymous classes.
+Route controllers can be closure functions, class names, controllers, class instances, or anonymous classes.
 
 ##### Closure Function
 ```php
@@ -66,20 +66,4 @@ $tipsy->router()
 			echo 'Page';
 		}
 	});
-```
-
----
-
-##### Defining using an array
-You can create the route using an array to allow further customization, including multiple comma separated methods.
-
-```php
-$tipsy->router()
-	->when([
-		'route' => 'update',
-		'method' => 'post,put',
-		'controller' => function() {
-			echo 'Updating content...';
-		}
-	]);
 ```
