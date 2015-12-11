@@ -27,12 +27,14 @@ See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-T
 ---
 
 #### Route Params
-Routes accept params similar to [Express Routes](http://expressjs.com/en/4x/api.html#req).
+Routes accept colon delimited params.
 
 ```php
 $tipsy->router()->when('user/:name', function($Params) {
-    echo $Params->name;
+	echo $Params->name;
 });
+
+See [Route Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params) for more information.
 ```
 
 ---
@@ -74,10 +76,10 @@ Routes can be mapped from one route to another.
 
 ```php
 $tipsy->router()
-    ->when('item/edit/:id', function($Params) {
-        echo $Params->id;
-    })
-    ->alias('item/:id/edit', 'item/edit/:id');
+	->when('item/edit/:id', function($Params) {
+		echo $Params->id;
+	})
+	->alias('item/:id/edit', 'item/edit/:id');
 ```
 
 See [Route Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases) for more information.
