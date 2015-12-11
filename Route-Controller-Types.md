@@ -57,7 +57,20 @@ $tipsy->router()
 	]);
 ```
 
-##### Route as array
+
+##### Anonymous Class
+```php
+$tipsy->router()
+	->when('some/page', new class() extends Tipsy\Controller {
+		public function init() {
+			echo 'Page';
+		}
+	});
+```
+
+---
+
+##### Defining using an array
 You can create the route using an array to allow further customization, including multiple comma separated methods.
 
 ```php
