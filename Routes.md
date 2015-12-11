@@ -55,6 +55,21 @@ $tipsy->router()
 
 ---
 
+#### Route Aliases
+Routes can be mapped from one route to another.
+
+```php
+$tipsy->router()
+    ->when('item/edit/:id', function($Params) {
+        echo $Params->id;
+    })
+    ->alias('item/:id/edit', 'item/edit/:id');
+```
+
+See [Route-Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases) for more information.
+
+---
+
 #### Routing URLs
 Tipsy will either read your `$_SERVER['REQUEST_URI']`, or a `$_REQUEST['__url']` variable. 
 
