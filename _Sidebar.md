@@ -17,7 +17,7 @@
   1. [[Built in Services]]
 1. [[Middleware]]
 1. [[Views]]
-  1. [[PHTML]]
+  1. [[PHTML|PHTML-View-Templates]]
 1. [[Examples]]
 1. [[Plugins]]
 1. [[About]]
