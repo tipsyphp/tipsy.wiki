@@ -3,3 +3,6 @@
 
 Tipsy is an MVW (Model, View, Whatever) PHP micro framework inspired by [AngularJS](https://angularjs.org/). It provides a very lightweight, easy to use interface for websites, rest apis, and dependency injection.
 
+---
+
+If you prefer, you can download a [Single Page](https://github-wiki-single-page.herokuapp.com/tipsyphp/tipsy) version of the docs.
