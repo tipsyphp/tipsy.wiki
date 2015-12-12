@@ -1,7 +1,7 @@
 See [Installing Composer](https://github.com/tipsyphp/tipsy/wiki/Installing-Composer) if you have not already installed composer.
 
 Run the following command:
-```sh
+```php
 composer require tipsyphp/tipsy --prefer-dist
 ```
 
