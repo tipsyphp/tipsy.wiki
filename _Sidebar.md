@@ -1,13 +1,13 @@
-1. [Home](https://github.com/tipsyphp/tipsy/wiki)
-1. [Getting Started](https://github.com/tipsyphp/tipsy/wiki/Getting-Started)
-  1. [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config)
-  1. [Installation](https://github.com/tipsyphp/Tipsy/wiki/Installation)
+1. [[Home]]
+1. [[Getting Started]]
+  1. [[Server Config]]
+  1. [[Installation]]
   1. [[Installing Composer]]
-1. [App](https://github.com/tipsyphp/tipsy/wiki/App)
-1. [Config](https://github.com/tipsyphp/tipsy/wiki/Config)
-1. [Routes](https://github.com/tipsyphp/tipsy/wiki/Routes)
-  1. [Methods](https://github.com/tipsyphp/tipsy/wiki/Route-Methods)
-  1. [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-Types)
+1. [[App]]
+1. [[Config]]
+1. [[Routes]]
+  1. [[Methods|Route-Methods]]
+  1. [[Controller Types|Route-Controller-Types]]
   1. [Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params)
   1. [Aliases](https://github.com/tipsyphp/tipsy/wiki/Route-Aliases)
   1. [Dependency Injection](https://github.com/tipsyphp/tipsy/wiki/Dependency-Injection)
