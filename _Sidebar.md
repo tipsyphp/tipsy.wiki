@@ -2,6 +2,7 @@
 1. [Getting Started](https://github.com/tipsyphp/tipsy/wiki/Getting-Started)
   1. [Server Config](https://github.com/tipsyphp/tipsy/wiki/Server-Config)
   1. [Installation](https://github.com/tipsyphp/Tipsy/wiki/Installation)
+  1. [[Installing Composer]]
 1. [App](https://github.com/tipsyphp/tipsy/wiki/App)
 1. [Config](https://github.com/tipsyphp/tipsy/wiki/Config)
 1. [Routes](https://github.com/tipsyphp/tipsy/wiki/Routes)
