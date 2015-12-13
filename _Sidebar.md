@@ -4,6 +4,7 @@
   1. [[Installation]]
   1. [[Installing Composer]]
 1. [[App]]
+  1. [[Route Shorthand|App-Route-Shorthand]]
 1. [[Config]]
 1. [[Routes]]
   1. [[Methods|Route-Methods]]
