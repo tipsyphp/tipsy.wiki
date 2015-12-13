@@ -1,3 +1,40 @@
+#### Basic usage
+
+```php
+use Tipsy\Tipsy;
+
+$app = new Tipsy;
+$app->get('home', function($View) {
+	$View->display('home', [user => 'crystal']);
+});
+```
+
+```phtml
+<h1>Hello <?=$user?></h1>
+```
+
+
+#### API & DBO usage
+
+```php
+$app->post('drink/:id', function($Params, $Request, $Maitai) {
+    $Maitai
+        ->load($Params->id)
+        ->serialize($Request->request())
+        ->save();
+        echo $Maitai->json()
+    });
+```
+
+###### POST /drink/1?rating=5&name=maitai
+```
+{"id": 1, "name": "maitai", "rating": 5}
+```
+
+---
+
+#### Example code
+
 All example code is provided in their own repo with 1 click deployments provided free by [Heroku](http://heroku.com).
 
 
