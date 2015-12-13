@@ -26,9 +26,8 @@ $app->post('drink/:id', function($Params, $Request, $Maitai) {
     });
 ```
 
-###### POST /drink/1?rating=5&name=maitai
-```
-{"id": 1, "name": "maitai", "rating": 5}
+```sh
+POST /drink/1?rating=5&name=maitai
 ```
 
 ---
