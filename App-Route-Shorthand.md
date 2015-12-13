@@ -2,7 +2,7 @@ The App object exposes and forwards the `get`, `post` and `when` methods to its 
 
 ```php
 $app->get('user/:name', function($Params) {
-  echo $Params->name;
+	echo $Params->name;
 });
 ```
 
@@ -10,11 +10,11 @@ or
 
 ```php
 $app->when([
-  'route' => 'user/:name',
-  'method' => 'get',
-  'controller' => function($Params) {
-    echo $Params->name
-  }
+	'route' => 'user/:name',
+	'method' => 'get',
+	'controller' => function($Params) {
+		echo $Params->name
+	}
 ]);
 ```
 
