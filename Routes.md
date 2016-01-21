@@ -35,7 +35,7 @@ $tipsy->router()->when('user/:name', function($Params) {
 });
 ```
 
-See [Route Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params) for more information.
+See [Route Params](https://github.com/tipsyphp/tipsy/wiki/Route-Params-%26-Regex) for more information.
 
 ---
 
