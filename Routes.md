@@ -27,7 +27,7 @@ See [Controller Types](https://github.com/tipsyphp/tipsy/wiki/Route-Controller-T
 ---
 
 #### Route Params
-Routes accept colon delimited params.
+Routes accept colon delimited params, as well as regex routes.
 
 ```php
 $tipsy->router()->when('user/:name', function($Params) {
