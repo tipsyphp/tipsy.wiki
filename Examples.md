@@ -22,8 +22,8 @@ $app->post('drink/:id', function($Params, $Request, $Maitai) {
         ->load($Params->id)
         ->serialize($Request->request())
         ->save();
-        echo $Maitai->json()
-    });
+    echo $Maitai->json()
+});
 ```
 
 ```sh
