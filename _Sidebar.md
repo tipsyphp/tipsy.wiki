@@ -9,7 +9,7 @@
 1. [[Routes]]
   1. [[Methods|Route-Methods]]
   1. [[Controller Types|Route-Controller-Types]]
-  1. [[Params|Route-Params]]
+  1. [[Params & Regex|Route-Params-&-Regex]]
   1. [[Aliases|Route-Aliases]]
   1. [[Dependency Injection]]
   1. [Advanced Routing](https://github.com/tipsyphp/tipsy/wiki/Advanced-Routing)
