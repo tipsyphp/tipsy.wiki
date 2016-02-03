@@ -35,6 +35,18 @@ $user = User::o([
 ]);
 ```
 
+### Resource creation
+Resources are defined using Tipsy's Service interface. See [[User-Defined-Services]] for more information. 
+
+```php
+$tipsy->service('User', [
+	_id => 'id',
+	_table => 'user'
+]);
+```
+
+---
+
 ### Examples
 Loading an item using route params
 
