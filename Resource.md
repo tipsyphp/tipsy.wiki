@@ -78,13 +78,13 @@ var_dump($user->exports()); // dumps an array with the user devin
 ```
 
 ##### json
-Resource allows use of `$resource->json()` and `json_encode($resource)` interchangeably.
+Resource allows use of `$resource->json()` and `json_encode($resource)` interchangeably. Both these method call the `exports` method.
 
 ```php
 $user = new User([
 	name => 'devin'
 ]);
-var_dump($user->exports()); // dumps an array with the user devin
+echo $user->json(); // prints the json output of the resources properties
 ```
 
 ##### createTable
@@ -108,7 +108,8 @@ $tipsy->service('User', [
 ---
 
 ### Examples
-Loading an item using route params
+
+##### Loading an item using route params
 
 ```php
 // create the User model based on the resource class
