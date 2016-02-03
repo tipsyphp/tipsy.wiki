@@ -86,10 +86,24 @@ $tipsy->router()
 #### Displaying a partial template
 By accessing the **$this** variable you can access the current $View service.
 
+##### render
+Renders a file and returns as string
 ```phtml
-<b>Some stuff</b>
-<? $this->display('stuff'); ?>
+<?=$this->render('file', ['user' => 'devin'])?>
 ```
+
+##### display
+Calls the `render` function and prints the output
+```phtml
+<? $this->display('file', ['user' => 'devin']); ?>
+```
+
+##### $include
+Renders a file with the current scope and returns the output
+```phtml
+<?=$include('file', ['user' => 'devin'])?>
+```
+
 
 
 #### Adding paths in config
@@ -109,26 +123,4 @@ stack[]=main/english
 stack[]=main/spanish
 stack[]=cobrand/english
 stack[]=cobrand/spanish
-```
-
----
-
-## Template Methods
-
-##### render
-Renders a file and returns as string
-```phtml
-<?=$this->render('file', ['user' => 'devin'])?>
-```
-
-##### display
-Calls the `render` function and prints the output
-```phtml
-<? $this->display('file', ['user' => 'devin']); ?>
-```
-
-##### $include
-Renders a file with the current scope and returns the output
-```phtml
-<?=$include('file', ['user' => 'devin'])?>
 ```
