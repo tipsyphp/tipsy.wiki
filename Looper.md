@@ -44,6 +44,18 @@ or
 echo json_encode($loop);
 ```
 
+##### set
+Set properties of all items in a loop
+```php
+$loop = new \Tipsy\Looper([
+	(object)['a' => 1],
+	(object)['a' => 1],
+	(object)['a' => 2]
+]);
+$loop = $loop->set('a', 1);
+echo $loop->json(); // returns 3 items with a set to 1
+```
+
 ##### filter
 Filtering a Loop will return all objects who's properties match the properties of a passed argument.
 ```php
@@ -84,6 +96,16 @@ $loop = $loop->slice(1, 2);
 echo $loop->json(); // returns the last 2 items in json
 ```
 
+##### parent
+When nesting loops, parent returns the immediate parent loop. This is most useful when using filters
+$loop = new \Tipsy\Looper([
+	(object)['a' => 1],
+	(object)['a' => 1],
+	(object)['a' => 2]
+]);
+$loop = $loop->filter(['a' => 1])->set('a', 2)->parent();
+echo $loop->json(); // returns a list of 3 items with a set to 2
+```
 
 ---
 
