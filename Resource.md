@@ -4,7 +4,7 @@ Tipsy provides a simple ORM for SQL.
 
 ### Methods
 
-##### load | o
+##### load, o
 Load is called on class instantiation, or when called using object notation. Accepts either an **id**, an array, or ab object to construct.
 
 Load the object by $id from the database
@@ -35,7 +35,7 @@ $user = User::o([
 ]);
 ```
 
-##### query | q
+##### query, q
 Send a query to retrieve a list of items. This will return a [[Looper]] object.
 
 ```php
