@@ -46,8 +46,22 @@ or
 User::q('select * from user where name like ', ['devin%']);
 ```
 
-
 Note that both the Resource object and the Looper object have the method `get`. You can always safely use `$object->get(0)` regardless of object type.
+
+##### dbId
+Returns the database id of the object
+
+```php
+$user = $User->load(1);
+echo $user->dbId(); // prints 1
+```
+
+##### createTable
+*Not yet fully implemented*
+
+##### dropTable
+*Not yet fully implemented*
+
 
 ### Resource creation
 Resources are defined using Tipsy's Service interface. See [[User-Defined-Services]] for more information. 
