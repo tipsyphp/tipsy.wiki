@@ -1,4 +1,4 @@
-Tipsy does not come with a complicated tempting engine. All templates are [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Templates). It supports layouts as well as cascading include directories.
+Tipsy comes with a [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Templates) template system. It supports layouts as well as cascading include directories.
 
 ## Examples
 
