@@ -56,12 +56,44 @@ $user = $User->load(1);
 echo $user->dbId(); // prints 1
 ```
 
+##### properties
+Returns the objects properties as an array
+
+```php
+$user = new User([
+	name => 'devin'
+]);
+var_dump($user->properties()); // dumps an array with the user devin
+```
+
+
+##### exports
+By default, returns the object's properties. This method is called internally by `json()`, and is best used when dumping different data for different users.
+
+```php
+$user = new User([
+	name => 'devin'
+]);
+var_dump($user->exports()); // dumps an array with the user devin
+```
+
+##### json
+Resource allows use of `$resource->json()` and `json_encode($resource)` interchangeably.
+
+```php
+$user = new User([
+	name => 'devin'
+]);
+var_dump($user->exports()); // dumps an array with the user devin
+```
+
 ##### createTable
 *Not yet fully implemented*
 
 ##### dropTable
 *Not yet fully implemented*
 
+---
 
 ### Resource creation
 Resources are defined using Tipsy's Service interface. See [[User-Defined-Services]] for more information. 
