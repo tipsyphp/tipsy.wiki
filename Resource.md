@@ -47,7 +47,7 @@ User::q('select * from user where name like ', ['devin%']);
 ```
 
 
-Note that both the Resource object and the Looper object have the method `get`. You can always safely use `$object->get(0)` regardless of object type checking.
+Note that both the Resource object and the Looper object have the method `get`. You can always safely use `$object->get(0)` regardless of object type.
 
 ### Resource creation
 Resources are defined using Tipsy's Service interface. See [[User-Defined-Services]] for more information. 
