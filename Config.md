@@ -29,7 +29,7 @@ $tipsy->config(['view' => [
 ```
 
 #### Include Files
-Tipsy supports both [INI](http://php.net/manual/en/function.parse-ini-file.php) and [YAML](http://yaml.org/) file formats.
+Tipsy supports both [INI](http://php.net/manual/en/function.parse-ini-file.php) and [YAML](http://yaml.org/) file formats. YML parsing requires a yml parsing library. You can install one using `symfony/yaml` from Packagist, or the `yaml_parse_file` function using [PECL](http://php.net/manual/en/yaml.installation.php)
 
 ```php
 // Tell tipsy to read the config files
