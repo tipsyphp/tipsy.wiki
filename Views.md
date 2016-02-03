@@ -91,7 +91,7 @@ By accessing the **$this** variable you can access the current $View service.
 
 
 #### Adding paths in config
-You can set config either using the methods above, or using an ini file. For more information on config, see [Config](https://github.com/tipsyphp/Tipsy/wiki/Config).
+You can set config either using the methods above, or using an config file. For more information on config, see [Config](https://github.com/tipsyphp/Tipsy/wiki/Config).
 
 ```php
 // Tell tipsy to read the config file
