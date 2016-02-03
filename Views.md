@@ -1,5 +1,29 @@
 Tipsy comes with a [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Templates) template system. It supports layouts as well as cascading include directories.
 
+---
+
+## Methods
+
+##### render
+Renders a file and returns as string
+```phtml
+<? $this->display('file', ['user' => 'devin']); ?>
+```
+
+##### display
+Calls the `render` function and prints the output
+```phtml
+<?=$this->render('file', ['user' => 'devin'])?>
+```
+
+##### $include
+Renders a file with the current scope and returns the output
+```phtml
+<?=$include('file', ['user' => 'devin'])?>
+```
+
+---
+
 ## Examples
 
 #### Single view with no layout
