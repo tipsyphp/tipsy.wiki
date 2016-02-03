@@ -19,6 +19,8 @@
 1. [[Middleware]]
 1. [[Views]]
   1. [[PHTML|PHTML-View-Templates]]
+1. [[Resource]]
+  1. [[Factory]]
 1. [[Examples]]
 1. [[Plugins]]
 1. [[About]]
