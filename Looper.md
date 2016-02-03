@@ -45,26 +45,45 @@ echo json_encode($loop);
 ```
 
 ##### filter
-
-##### not
-Not works the same as filter except backwards
-
-##### slice
-Slice works similar to [array_slice](http://us3.php.net/manual/en/function.array-slice.php)
-
-##### 
+Filtering a Loop will return all objects who's properties match the properties of a passed argument.
 ```php
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
-	(object)['a' => 2],
-	(object)['a' => 3]
+	(object)['a' => 1],
+	(object)['a' => 2]
 ]);
-$val = 0;
-$loop->each(function() use (&$val) {
-	$val += $this->a;
-});
-echo $val; // outputs 6
+$loop = $loop->filter([
+	'a' => 1
+]);
+echo $loop->json(); // returns the first 2 items as json
 ```
+
+##### not
+Not works the same as filter except backwards
+```php
+$loop = new \Tipsy\Looper([
+	(object)['a' => 1],
+	(object)['a' => 1],
+	(object)['a' => 2]
+]);
+$loop = $loop->not([
+	'a' => 1
+]);
+echo $loop->json(); // returns the last item in json
+```
+
+##### slice
+Slice works similar to [array_slice](http://us3.php.net/manual/en/function.array-slice.php)
+```php
+$loop = new \Tipsy\Looper([
+	(object)['a' => 1],
+	(object)['a' => 1],
+	(object)['a' => 2]
+]);
+$loop = $loop->slice(1, 2);
+echo $loop->json(); // returns the last 2 items in json
+```
+
 
 ---
 
