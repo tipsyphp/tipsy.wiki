@@ -21,6 +21,7 @@
   1. [[PHTML|PHTML-View-Templates]]
 1. [[Resource]]
   1. [[Factory]]
+1. [[Looper]]
 1. [[Examples]]
 1. [[Plugins]]
 1. [[About]]
