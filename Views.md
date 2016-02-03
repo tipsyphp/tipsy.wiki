@@ -7,13 +7,13 @@ Tipsy comes with a [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Tem
 ##### render
 Renders a file and returns as string
 ```phtml
-<? $this->display('file', ['user' => 'devin']); ?>
+<?=$this->render('file', ['user' => 'devin'])?>
 ```
 
 ##### display
 Calls the `render` function and prints the output
 ```phtml
-<?=$this->render('file', ['user' => 'devin'])?>
+<? $this->display('file', ['user' => 'devin']); ?>
 ```
 
 ##### $include
