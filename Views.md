@@ -14,8 +14,7 @@ $tipsy->config(['view' => [
 // Set up the router
 $tipsy->router()
 	->when('/', function($View, $Scope) {
-		$Scope->user = 'Devin';
-		$View->display('home');
+		$View->display('home', ['user' => 'Devin']);
 	});
 ```
 
