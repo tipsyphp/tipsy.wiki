@@ -2,28 +2,6 @@ Tipsy comes with a [phtml](https://github.com/tipsyphp/tipsy/wiki/PHTML-View-Tem
 
 ---
 
-## Methods
-
-##### render
-Renders a file and returns as string
-```phtml
-<?=$this->render('file', ['user' => 'devin'])?>
-```
-
-##### display
-Calls the `render` function and prints the output
-```phtml
-<? $this->display('file', ['user' => 'devin']); ?>
-```
-
-##### $include
-Renders a file with the current scope and returns the output
-```phtml
-<?=$include('file', ['user' => 'devin'])?>
-```
-
----
-
 ## Examples
 
 #### Single view with no layout
@@ -131,4 +109,26 @@ stack[]=main/english
 stack[]=main/spanish
 stack[]=cobrand/english
 stack[]=cobrand/spanish
+```
+
+---
+
+## Template Methods
+
+##### render
+Renders a file and returns as string
+```phtml
+<?=$this->render('file', ['user' => 'devin'])?>
+```
+
+##### display
+Calls the `render` function and prints the output
+```phtml
+<? $this->display('file', ['user' => 'devin']); ?>
+```
+
+##### $include
+Renders a file with the current scope and returns the output
+```phtml
+<?=$include('file', ['user' => 'devin'])?>
 ```
