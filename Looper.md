@@ -2,9 +2,25 @@ Looper provides an interface similar to [Iterator](http://php.net/manual/en/clas
 
 ---
 
-### Looping
+### Methods
+
+#### each
 Looper allows the use of either `$object->each()` or `foreach ($object)` interchangeably.
+
 ```php
+foreach ($loop as $item) {
+	//item
+}
+```
+or
+```php
+$loop->each(function() {
+	// $this
+});
+```
+
+#### filter
+
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
 	(object)['a' => 2],
