@@ -39,6 +39,12 @@ $user = User::o([
 Loading an item using route params
 
 ```php
+// create the User model based on the resource class
+$tipsy->service('User', [
+	_id => 'id',
+	_table => 'user'
+]);
+// load the user when the route is visited and display the user name
 $tipsy->when('user/:id', function($Params, $User) {
 	echo $User->load($Params->id)->name;
 });
