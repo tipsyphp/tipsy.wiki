@@ -1,0 +1,45 @@
+Tipsy provides a simple ORM for SQL.
+
+---
+
+### Methods
+
+##### load
+Load is called on class instantiation, or when called using object notation. Accepts either an **id**, an array, or ab object to construct.
+
+**Load the object by $id from the database**
+```php
+$User->load($id);
+```
+or
+```php
+User::o($id);
+```
+
+**Create a new object with an array.**  You may also pass an object instead of an array in replace of any of the 3 examples below.
+```php
+$user = $User->load([
+	name => 'devin'
+]);
+```
+or
+```php
+$user = new User([
+	name => 'devin'
+]);
+```
+or
+```php
+$user = User::o([
+	name => 'devin'
+]);
+```
+
+### Examples
+Loading an item using route params
+
+```php
+$tipsy->when('user/:id', function($Params, $User) {
+	echo $User->load($Params->id)->name;
+});
+```
