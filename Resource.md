@@ -4,10 +4,10 @@ Tipsy provides a simple ORM for SQL.
 
 ### Methods
 
-##### load
+##### load | o
 Load is called on class instantiation, or when called using object notation. Accepts either an **id**, an array, or ab object to construct.
 
-**Load the object by $id from the database**
+Load the object by $id from the database
 ```php
 $User->load($id);
 ```
@@ -16,7 +16,7 @@ or
 User::o($id);
 ```
 
-**Create a new object with an array.**  You may also pass an object instead of an array in replace of any of the 3 examples below.
+Create a new object with an array.  You may also pass an object instead of an array in replace of any of the 3 examples below.
 ```php
 $user = $User->load([
 	name => 'devin'
@@ -34,6 +34,20 @@ $user = User::o([
 	name => 'devin'
 ]);
 ```
+
+##### query | q
+Send a query to retrieve a list of items. This will return a [[Looper]] object.
+
+```php
+$User->query('select * from user where name like ', ['devin%']);
+```
+or
+```php
+User::q('select * from user where name like ', ['devin%']);
+```
+
+
+Note that both the Resource object and the Looper object have the method `get`. You can always safely use `$object->get(0)` regardless of object type checking.
 
 ### Resource creation
 Resources are defined using Tipsy's Service interface. See [[User-Defined-Services]] for more information. 
