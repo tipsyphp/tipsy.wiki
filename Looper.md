@@ -34,7 +34,7 @@ $loop->get(0);
 ```
 
 ##### filter
-
+```php
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
 	(object)['a' => 2],
