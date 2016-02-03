@@ -4,8 +4,8 @@ Looper provides an interface similar to [Iterator](http://php.net/manual/en/clas
 
 ### Methods
 
-#### each
-Looper allows the use of either `$object->each()` or `foreach ($object)` interchangeably.
+##### each
+Looper allows the use of `$object->each()`, `foreach ($object)`, or `while($object->valid()` interchangeably.
 
 ```php
 foreach ($loop as $item) {
@@ -18,8 +18,15 @@ $loop->each(function() {
 	// $this
 });
 ```
+or
+```php
+while ($loop->valid()) {
+	// $loop->current()
+	$loop->next();
+}
+```
 
-#### filter
+##### filter
 
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
