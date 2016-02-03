@@ -98,6 +98,8 @@ echo $loop->json(); // returns the last 2 items in json
 
 ##### parent
 When nesting loops, parent returns the immediate parent loop. This is most useful when using filters
+
+```php
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
 	(object)['a' => 1],
