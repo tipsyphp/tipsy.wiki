@@ -5,7 +5,7 @@ Looper provides an interface similar to [Iterator](http://php.net/manual/en/clas
 ### Methods
 
 ##### each
-Looper allows the use of `$object->each()`, `foreach ($object)`, or `while($object->valid()` interchangeably.
+Looper allows the use of `$loop->each()`, `foreach ($loop as $item)`, or `while($loop->valid()` interchangeably.
 
 ```php
 foreach ($loop as $item) {
@@ -33,7 +33,26 @@ Get grabs an item in the loop by index.
 $loop->get(0);
 ```
 
+##### json
+Looper allows the use of `$loop->json()` or `json_encode($loop)` interchangeably.
+
+```php
+echo $loop->json();
+```
+or 
+```php
+echo json_encode($loop);
+```
+
 ##### filter
+
+##### not
+Not works the same as filter except backwards
+
+##### slice
+Slice works similar to [array_slice](http://us3.php.net/manual/en/function.array-slice.php)
+
+##### 
 ```php
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
@@ -47,6 +66,7 @@ $loop->each(function() use (&$val) {
 echo $val; // outputs 6
 ```
 
+---
 
 ### Advanced Usage
 You can see some more advanced examples in [tests/LooperTest.php](https://github.com/tipsyphp/tipsy/blob/master/tests/LooperTest.php).
