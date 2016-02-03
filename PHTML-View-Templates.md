@@ -54,7 +54,7 @@ echo '</div>';
 ###### friends.php
 ```php
 $Scope->friends = ['bob','jim','katie'];
-$Scope->display('friends');
+$View->display('friends');
 ```
 
 ###### friends.phtml
