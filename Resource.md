@@ -68,7 +68,7 @@ var_dump($user->properties()); // dumps an array with the user devin
 
 
 ##### exports
-By default, returns the object's properties. This method is called internally by `json()`, and is best used when dumping different data for different users.
+By default, returns the object's properties. This method is called internally by `json()`, and is best used when dumping different data for different users. 
 
 ```php
 $user = new User([
@@ -120,5 +120,43 @@ $tipsy->service('User', [
 // load the user when the route is visited and display the user name
 $tipsy->when('user/:id', function($Params, $User) {
 	echo $User->load($Params->id)->name;
+});
+```
+
+##### Overload the exports method for a user
+
+```php
+// create the User model
+class User extends \Tipsy\Resource {
+	public function exports() {
+		$props = $this->properties();
+
+		// properties viewable by anyone
+		$public = ['id', 'name', 'location', 'website', 'image'];
+
+		// properties viewable only by the logged in user
+		$private = ['email', 'gender', 'auth'];
+
+		if (Tipsy::middleware('Session')->user()) {
+			$public = array_merge($public, $private);
+		}
+
+		foreach ($props as $key => $prop) {
+			if (!in_array($key, $public)) {
+				unset($props[$key]);
+			}
+		}
+
+		return $props;
+	}
+
+	public function __construct($id = null) {
+		$this->idVar('id')->table('user')->load($id);
+	}
+}
+
+// load the user when the route is visited and display the users properties
+$tipsy->when('user/:id', function($Params, $User) {
+	echo $User->load($Params->id)->json();
 });
 ```
