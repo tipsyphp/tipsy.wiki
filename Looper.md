@@ -26,6 +26,13 @@ while ($loop->valid()) {
 }
 ```
 
+##### get
+Get grabs an item in the loop by index.
+
+```php
+$loop->get(0);
+```
+
 ##### filter
 
 $loop = new \Tipsy\Looper([
@@ -39,3 +46,7 @@ $loop->each(function() use (&$val) {
 });
 echo $val; // outputs 6
 ```
+
+
+### Advanced Usage
+You can see some more advanced examples in [tests/LooperTest.php](https://github.com/tipsyphp/tipsy/blob/master/tests/LooperTest.php).
