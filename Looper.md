@@ -3,6 +3,7 @@ Looper provides an interface similar to [Iterator](http://php.net/manual/en/clas
 ---
 
 ### Looping
+Looper allows the use of either `$object->each()` or `foreach ($object)` interchangeably.
 ```php
 $loop = new \Tipsy\Looper([
 	(object)['a' => 1],
