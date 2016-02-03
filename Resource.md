@@ -68,7 +68,7 @@ var_dump($user->properties()); // dumps an array with the user devin
 
 
 ##### exports
-By default, returns the object's properties. This method is called internally by `json()`, and is best used when dumping different data for different users. 
+By default, returns the object's properties. This method is called internally by `json()`, and is best used when dumping different data for different users. See [the example below](#overload-the-exports-method-for-a-user) for more info.
 
 ```php
 $user = new User([
