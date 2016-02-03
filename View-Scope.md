@@ -21,6 +21,7 @@ $tipsy->when('friends', function($View) {
 
 #### Multi Scope
 
+###### whatever.php
 ```php
 $data = [
 	'user' => [
@@ -35,6 +36,7 @@ $data = [
 $View->display('home', $data);
 ```
 
+###### home.phtml
 ```phtml
 Hello <?=$user->name?>!
 
@@ -43,6 +45,7 @@ Hello <?=$user->name?>!
 <? endforeach ; ?>
 ```
 
+###### friend.phtml
 ```phtml
 <?=$user?>
 ```
