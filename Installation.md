@@ -15,6 +15,8 @@ If you prefer you can add it directly to your composer.json file and then run `c
 }
 ```
 
+---
+
 Include Tipsy using composer's autoload
 ```php
 require_once __DIR__ . '/../vendor/autoload.php';
