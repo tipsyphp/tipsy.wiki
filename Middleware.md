@@ -5,7 +5,7 @@ Middleware allows you to intercept or execute services before the app runs. Use 
 $tipsy = new Tipsy\Tipsy;
 
 $tipsy->middleware('LoginService', [
-	run => function() {
+	'run' => function() {
 		if (!$_SESSION['user']) {
 			// login
 		} else {
